@@ -1,0 +1,435 @@
+{
+  "total_questions": 25,
+  "total_passed": 25,
+  "accuracy_percentage": 100.0,
+  "average_latency_ms": 21.75,
+  "category_breakdown": {
+    "prerequisites": {
+      "total": 12,
+      "passed": 12,
+      "accuracy": 100.0
+    },
+    "specialization": {
+      "total": 4,
+      "passed": 4,
+      "accuracy": 100.0
+    },
+    "capstone": {
+      "total": 4,
+      "passed": 4,
+      "accuracy": 100.0
+    },
+    "core_requirement": {
+      "total": 2,
+      "passed": 2,
+      "accuracy": 100.0
+    },
+    "course_detail": {
+      "total": 3,
+      "passed": 3,
+      "accuracy": 100.0
+    }
+  },
+  "detailed_results": [
+    {
+      "id": "eval-01",
+      "category": "prerequisites",
+      "question": "What do I need before I can take CSE 3902?",
+      "overall_pass": true,
+      "retrieval_pass": true,
+      "source_pass": true,
+      "keyword_recall": 1.0,
+      "matched_keywords": [
+        "2231",
+        "2321"
+      ],
+      "latency_ms": 29.82,
+      "num_citations": 4,
+      "generated_answer": "To take **CSE 3902** (CSE 3902 Prerequisites: Project: Design, Development, and Documentation of Interactive Systems), you must satisfy the following prerequisites:\n\n- **CSE 2231**\n- **CSE 2321**\n- **..."
+    },
+    {
+      "id": "eval-02",
+      "category": "prerequisites",
+      "question": "What are the prerequisites for Software I CSE 2221?",
+      "overall_pass": true,
+      "retrieval_pass": true,
+      "source_pass": true,
+      "keyword_recall": 1.0,
+      "matched_keywords": [
+        "1151",
+        "1222",
+        "1223"
+      ],
+      "latency_ms": 21.14,
+      "num_citations": 4,
+      "generated_answer": "To take **CSE 2221** (CSE 2221 Prerequisites: Software I: Software Components), you must satisfy the following prerequisites:\n\n- **CSE 1212 or 1221 or 1222 or 1223 or 1224 or ENGR 1281H**\n- **MATH 115..."
+    },
+    {
+      "id": "eval-03",
+      "category": "prerequisites",
+      "question": "Can I take CSE 2231 before CSE 2221?",
+      "overall_pass": true,
+      "retrieval_pass": true,
+      "source_pass": true,
+      "keyword_recall": 1.0,
+      "matched_keywords": [
+        "2221"
+      ],
+      "latency_ms": 25.77,
+      "num_citations": 4,
+      "generated_answer": "To take **CSE 2231** (CSE 2231 Prerequisites: Software II: Software Development and Design), you must satisfy the following prerequisites:\n\n- **CSE 2221**\n- **CSE 2321 or concurrent**\n\n**Prerequisite ..."
+    },
+    {
+      "id": "eval-04",
+      "category": "prerequisites",
+      "question": "What are the prerequisites for Foundations II CSE 2331?",
+      "overall_pass": true,
+      "retrieval_pass": true,
+      "source_pass": true,
+      "keyword_recall": 1.0,
+      "matched_keywords": [
+        "2231",
+        "2321"
+      ],
+      "latency_ms": 18.2,
+      "num_citations": 4,
+      "generated_answer": "To take **CSE 2331** (CSE 2331 Prerequisites: Foundations II: Data Structures and Algorithms), you must satisfy the following prerequisites:\n\n- **CSE 2231**\n- **CSE 2321**\n- **STAT 3470 or concurrent*..."
+    },
+    {
+      "id": "eval-05",
+      "category": "prerequisites",
+      "question": "What courses do I need before taking Systems I CSE 2421?",
+      "overall_pass": true,
+      "retrieval_pass": true,
+      "source_pass": true,
+      "keyword_recall": 1.0,
+      "matched_keywords": [
+        "2231",
+        "2321"
+      ],
+      "latency_ms": 18.3,
+      "num_citations": 4,
+      "generated_answer": "To take **CSE 2421** (CSE 2421 Prerequisites: Systems I: Introduction to Low-Level Programming and Computer Organization), you must satisfy the following prerequisites:\n\n- **CSE 2231**\n- **CSE 2321**\n..."
+    },
+    {
+      "id": "eval-06",
+      "category": "prerequisites",
+      "question": "What are the prerequisites for Systems II CSE 2431?",
+      "overall_pass": true,
+      "retrieval_pass": true,
+      "source_pass": true,
+      "keyword_recall": 1.0,
+      "matched_keywords": [
+        "2421"
+      ],
+      "latency_ms": 19.86,
+      "num_citations": 4,
+      "generated_answer": "To take **CSE 2431** (CSE 2431 Prerequisites: Systems II: Introduction to Operating Systems), you must satisfy the following prerequisites:\n\n- **CSE 2421**\n- **CSE 2331 or concurrent**\n\n**Prerequisite..."
+    },
+    {
+      "id": "eval-07",
+      "category": "prerequisites",
+      "question": "What do I need to take Web Applications CSE 3901?",
+      "overall_pass": true,
+      "retrieval_pass": true,
+      "source_pass": true,
+      "keyword_recall": 1.0,
+      "matched_keywords": [
+        "2231",
+        "2321"
+      ],
+      "latency_ms": 60.74,
+      "num_citations": 4,
+      "generated_answer": "Based on the official OSU Computer Science curriculum documents:\n\n### CSE 3901 Prerequisites: Project: Design, Development, and Documentation of Web Applications\nPrerequisites for CSE 3901 (Project: D..."
+    },
+    {
+      "id": "eval-08",
+      "category": "prerequisites",
+      "question": "What are the prerequisites for Software Engineering Techniques CSE 3231?",
+      "overall_pass": true,
+      "retrieval_pass": true,
+      "source_pass": true,
+      "keyword_recall": 1.0,
+      "matched_keywords": [
+        "3901",
+        "3902",
+        "3903"
+      ],
+      "latency_ms": 26.71,
+      "num_citations": 4,
+      "generated_answer": "To take **CSE 3231** (CSE 3231 Prerequisites: Software Engineering Techniques), you must satisfy the following prerequisites:\n\n- **CSE 3901 or 3902 or 3903**\n\n**Prerequisite Summary:** `CSE 3901 or CS..."
+    },
+    {
+      "id": "eval-09",
+      "category": "prerequisites",
+      "question": "What is required before taking Survey of Artificial Intelligence I CSE 3521?",
+      "overall_pass": true,
+      "retrieval_pass": true,
+      "source_pass": true,
+      "keyword_recall": 1.0,
+      "matched_keywords": [
+        "2331"
+      ],
+      "latency_ms": 19.53,
+      "num_citations": 4,
+      "generated_answer": "To take **CSE 3521** (CSE 3521 Prerequisites: Survey of Artificial Intelligence I: Basic Techniques), you must satisfy the following prerequisites:\n\n- **CSE 2331**\n\n**Prerequisite Summary:** `CSE 2331..."
+    },
+    {
+      "id": "eval-10",
+      "category": "prerequisites",
+      "question": "What do I need to take Database Systems CSE 3241?",
+      "overall_pass": true,
+      "retrieval_pass": true,
+      "source_pass": true,
+      "keyword_recall": 1.0,
+      "matched_keywords": [
+        "2231",
+        "2321"
+      ],
+      "latency_ms": 17.86,
+      "num_citations": 4,
+      "generated_answer": "Based on the official OSU Computer Science curriculum documents:\n\n### CSE 3241 Prerequisites: Introduction to Database Systems\nPrerequisites for CSE 3241 (Introduction to Database Systems):\nRequired P..."
+    },
+    {
+      "id": "eval-11",
+      "category": "specialization",
+      "question": "Which electives count toward the AI specialization?",
+      "overall_pass": true,
+      "retrieval_pass": true,
+      "source_pass": true,
+      "keyword_recall": 1.0,
+      "matched_keywords": [
+        "3521",
+        "5521",
+        "5522"
+      ],
+      "latency_ms": 22.42,
+      "num_citations": 4,
+      "generated_answer": "Based on the official OSU Computer Science curriculum documents:\n\n### BS CSE Specialization Tracks: Systems Specialization Requirements\nDocument: BS CSE Specialization Tracks - Systems Specialization ..."
+    },
+    {
+      "id": "eval-12",
+      "category": "specialization",
+      "question": "What are the core requirements for the Software Engineering specialization track?",
+      "overall_pass": true,
+      "retrieval_pass": true,
+      "source_pass": true,
+      "keyword_recall": 1.0,
+      "matched_keywords": [
+        "3231",
+        "3232"
+      ],
+      "latency_ms": 21.3,
+      "num_citations": 4,
+      "generated_answer": "Based on the official OSU Computer Science curriculum documents:\n\n### BS CSE Specialization Tracks: Software Engineering Specialization Requirements\nDocument: BS CSE Specialization Tracks - Software E..."
+    },
+    {
+      "id": "eval-13",
+      "category": "specialization",
+      "question": "What courses are in the Systems specialization track?",
+      "overall_pass": true,
+      "retrieval_pass": true,
+      "source_pass": true,
+      "keyword_recall": 1.0,
+      "matched_keywords": [
+        "3461",
+        "5441"
+      ],
+      "latency_ms": 17.45,
+      "num_citations": 4,
+      "generated_answer": "Based on the official OSU Computer Science curriculum documents:\n\n### BS CSE Specialization Tracks: Systems Specialization Requirements\nDocument: BS CSE Specialization Tracks - Systems Specialization ..."
+    },
+    {
+      "id": "eval-14",
+      "category": "specialization",
+      "question": "What math courses are required for the AI track at Ohio State?",
+      "overall_pass": true,
+      "retrieval_pass": true,
+      "source_pass": true,
+      "keyword_recall": 1.0,
+      "matched_keywords": [
+        "3470",
+        "2568"
+      ],
+      "latency_ms": 17.97,
+      "num_citations": 4,
+      "generated_answer": "Based on the official OSU Computer Science curriculum documents:\n\n### BS CSE Specialization Tracks: Artificial Intelligence Specialization Requirements\nDocument: BS CSE Specialization Tracks - Artific..."
+    },
+    {
+      "id": "eval-15",
+      "category": "capstone",
+      "question": "What are the prerequisites for the software capstone CSE 5911?",
+      "overall_pass": true,
+      "retrieval_pass": true,
+      "source_pass": true,
+      "keyword_recall": 1.0,
+      "matched_keywords": [
+        "3231",
+        "2501"
+      ],
+      "latency_ms": 19.64,
+      "num_citations": 4,
+      "generated_answer": "To take **CSE 5911** (CSE 5911 Prerequisites: Capstone Design: Software Applications), you must satisfy the following prerequisites:\n\n- **CSE 3231 or 5231**\n- **CSE 3901 or 3902 or 3903**\n- **CSE 2501..."
+    },
+    {
+      "id": "eval-16",
+      "category": "capstone",
+      "question": "What capstone options exist for AI specialization students?",
+      "overall_pass": true,
+      "retrieval_pass": true,
+      "source_pass": true,
+      "keyword_recall": 1.0,
+      "matched_keywords": [
+        "5914"
+      ],
+      "latency_ms": 17.5,
+      "num_citations": 4,
+      "generated_answer": "Based on the official OSU Computer Science curriculum documents:\n\n### BS CSE Specialization Tracks: Artificial Intelligence Specialization Requirements\nDocument: BS CSE Specialization Tracks - Artific..."
+    },
+    {
+      "id": "eval-17",
+      "category": "capstone",
+      "question": "What prerequisites do I need for the game design capstone CSE 5912?",
+      "overall_pass": true,
+      "retrieval_pass": true,
+      "source_pass": true,
+      "keyword_recall": 1.0,
+      "matched_keywords": [
+        "3902",
+        "3541"
+      ],
+      "latency_ms": 18.95,
+      "num_citations": 4,
+      "generated_answer": "To take **CSE 5912** (CSE 5912 Prerequisites: Capstone Design: Game Design and Development), you must satisfy the following prerequisites:\n\n- **CSE 3541 or 3902**\n- **CSE 2501**\n- **Second Writing cou..."
+    },
+    {
+      "id": "eval-18",
+      "category": "capstone",
+      "question": "How many credits is the CSE senior capstone project?",
+      "overall_pass": true,
+      "retrieval_pass": true,
+      "source_pass": true,
+      "keyword_recall": 1.0,
+      "matched_keywords": [
+        "4",
+        "credit"
+      ],
+      "latency_ms": 17.36,
+      "num_citations": 4,
+      "generated_answer": "Based on the official OSU Computer Science curriculum documents:\n\n### BS CSE Capstone Requirements: Senior Capstone Design Requirements and Prerequisites\nDocument: BS CSE Capstone Requirements - Senio..."
+    },
+    {
+      "id": "eval-19",
+      "category": "core_requirement",
+      "question": "What are the common core computing courses for BS CSE?",
+      "overall_pass": true,
+      "retrieval_pass": true,
+      "source_pass": true,
+      "keyword_recall": 0.29,
+      "matched_keywords": [
+        "2231",
+        "2501"
+      ],
+      "latency_ms": 18.18,
+      "num_citations": 4,
+      "generated_answer": "Based on the official OSU Computer Science curriculum documents:\n\n### BS CSE Specialization Tracks: Systems Specialization Requirements\nDocument: BS CSE Specialization Tracks - Systems Specialization ..."
+    },
+    {
+      "id": "eval-20",
+      "category": "core_requirement",
+      "question": "Which courses can fulfill the junior project requirement in CSE?",
+      "overall_pass": true,
+      "retrieval_pass": true,
+      "source_pass": true,
+      "keyword_recall": 0.33,
+      "matched_keywords": [
+        "3903"
+      ],
+      "latency_ms": 18.43,
+      "num_citations": 4,
+      "generated_answer": "Based on the official OSU Computer Science curriculum documents:\n\n### BS CSE Specialization Tracks: Systems Specialization Requirements\nDocument: BS CSE Specialization Tracks - Systems Specialization ..."
+    },
+    {
+      "id": "eval-21",
+      "category": "course_detail",
+      "question": "How many credit hours is CSE 2221 and what terms is it offered?",
+      "overall_pass": true,
+      "retrieval_pass": true,
+      "source_pass": true,
+      "keyword_recall": 1.0,
+      "matched_keywords": [
+        "4",
+        "Autumn",
+        "Spring"
+      ],
+      "latency_ms": 18.09,
+      "num_citations": 4,
+      "generated_answer": "Based on the official OSU Computer Science curriculum documents:\n\n### CSE 2221: Software I: Software Components\nCourse: CSE 2221 - Software I: Software Components\nCredit Hours: 4.0\nTypically Offered: ..."
+    },
+    {
+      "id": "eval-22",
+      "category": "course_detail",
+      "question": "What programming language is used in CSE 3901 Web Applications?",
+      "overall_pass": true,
+      "retrieval_pass": true,
+      "source_pass": true,
+      "keyword_recall": 1.0,
+      "matched_keywords": [
+        "Ruby",
+        "Rails"
+      ],
+      "latency_ms": 19.3,
+      "num_citations": 4,
+      "generated_answer": "Based on the official OSU Computer Science curriculum documents:\n\n### CSE 3901 Prerequisites: Project: Design, Development, and Documentation of Web Applications\nPrerequisites for CSE 3901 (Project: D..."
+    },
+    {
+      "id": "eval-23",
+      "category": "course_detail",
+      "question": "What is covered in Computer Networking CSE 3461?",
+      "overall_pass": true,
+      "retrieval_pass": true,
+      "source_pass": true,
+      "keyword_recall": 1.0,
+      "matched_keywords": [
+        "TCP/IP",
+        "socket",
+        "network"
+      ],
+      "latency_ms": 18.72,
+      "num_citations": 4,
+      "generated_answer": "Based on the official OSU Computer Science curriculum documents:\n\n### CSE 3461 Prerequisites: Computer Networking and Internet Technologies\nPrerequisites for CSE 3461 (Computer Networking and Internet..."
+    },
+    {
+      "id": "eval-24",
+      "category": "prerequisites",
+      "question": "What are the prerequisites for Advanced AI CSE 5521?",
+      "overall_pass": true,
+      "retrieval_pass": true,
+      "source_pass": true,
+      "keyword_recall": 1.0,
+      "matched_keywords": [
+        "3521",
+        "3470"
+      ],
+      "latency_ms": 21.74,
+      "num_citations": 4,
+      "generated_answer": "To take **CSE 5521** (CSE 5521 Prerequisites: Survey of Artificial Intelligence I: Advanced Techniques), you must satisfy the following prerequisites:\n\n- **CSE 3521**\n- **STAT 3470 or MATH 4530**\n\n**P..."
+    },
+    {
+      "id": "eval-25",
+      "category": "prerequisites",
+      "question": "What do I need before taking Machine Learning CSE 5522?",
+      "overall_pass": true,
+      "retrieval_pass": true,
+      "source_pass": true,
+      "keyword_recall": 1.0,
+      "matched_keywords": [
+        "3521",
+        "2568"
+      ],
+      "latency_ms": 18.73,
+      "num_citations": 4,
+      "generated_answer": "To take **CSE 5522** (CSE 5522 Prerequisites: Survey of Artificial Intelligence II: Advanced Statistical Approaches and Machine Learning), you must satisfy the following prerequisites:\n\n- **CSE 3521**..."
+    }
+  ]
+}

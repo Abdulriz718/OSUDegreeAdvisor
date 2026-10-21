@@ -1,0 +1,227 @@
+[
+  {
+    "id": "eval-01",
+    "category": "prerequisites",
+    "question": "What do I need before I can take CSE 3902?",
+    "expected_course_codes": ["CSE 2231", "CSE 2321"],
+    "expected_keywords": ["2231", "2321"],
+    "expected_source_types": ["course_catalog"],
+    "ground_truth_answer": "Prerequisites for CSE 3902 are CSE 2231 (Software II), CSE 2321 (Foundations I), and CSE 2421 (or 3430), along with enrollment in the CSE, CIS, or Data Analytics major."
+  },
+  {
+    "id": "eval-02",
+    "category": "prerequisites",
+    "question": "What are the prerequisites for Software I CSE 2221?",
+    "expected_course_codes": ["CSE 2221"],
+    "expected_keywords": ["1151", "1222", "1223"],
+    "expected_source_types": ["course_catalog"],
+    "ground_truth_answer": "Prerequisites for CSE 2221 are an introductory programming course (such as CSE 1222, 1223, or placement) and Math 1151 (Calculus I) as a prerequisite or concurrent."
+  },
+  {
+    "id": "eval-03",
+    "category": "prerequisites",
+    "question": "Can I take CSE 2231 before CSE 2221?",
+    "expected_course_codes": ["CSE 2231", "CSE 2221"],
+    "expected_keywords": ["2221"],
+    "expected_source_types": ["course_catalog"],
+    "ground_truth_answer": "No, CSE 2221 (Software I) is a direct prerequisite for CSE 2231 (Software II)."
+  },
+  {
+    "id": "eval-04",
+    "category": "prerequisites",
+    "question": "What are the prerequisites for Foundations II CSE 2331?",
+    "expected_course_codes": ["CSE 2331", "CSE 2231", "CSE 2321"],
+    "expected_keywords": ["2231", "2321"],
+    "expected_source_types": ["course_catalog"],
+    "ground_truth_answer": "Prerequisites for CSE 2331 are CSE 2231 (Software II) and CSE 2321 (Foundations I)."
+  },
+  {
+    "id": "eval-05",
+    "category": "prerequisites",
+    "question": "What courses do I need before taking Systems I CSE 2421?",
+    "expected_course_codes": ["CSE 2421", "CSE 2231", "CSE 2321"],
+    "expected_keywords": ["2231", "2321"],
+    "expected_source_types": ["course_catalog"],
+    "ground_truth_answer": "Prerequisites for CSE 2421 are CSE 2231 (Software II) and CSE 2321 (Foundations I)."
+  },
+  {
+    "id": "eval-06",
+    "category": "prerequisites",
+    "question": "What are the prerequisites for Systems II CSE 2431?",
+    "expected_course_codes": ["CSE 2431", "CSE 2421"],
+    "expected_keywords": ["2421"],
+    "expected_source_types": ["course_catalog"],
+    "ground_truth_answer": "Prerequisite for CSE 2431 is CSE 2421 (Systems I), with CSE 2331 as prerequisite or concurrent."
+  },
+  {
+    "id": "eval-07",
+    "category": "prerequisites",
+    "question": "What do I need to take Web Applications CSE 3901?",
+    "expected_course_codes": ["CSE 3901", "CSE 2231", "CSE 2321"],
+    "expected_keywords": ["2231", "2321"],
+    "expected_source_types": ["course_catalog"],
+    "ground_truth_answer": "Prerequisites for CSE 3901 are CSE 2231, CSE 2321, CSE 2421 (or 3430), and major enrollment."
+  },
+  {
+    "id": "eval-08",
+    "category": "prerequisites",
+    "question": "What are the prerequisites for Software Engineering Techniques CSE 3231?",
+    "expected_course_codes": ["CSE 3231"],
+    "expected_keywords": ["3901", "3902", "3903"],
+    "expected_source_types": ["course_catalog"],
+    "ground_truth_answer": "Prerequisite for CSE 3231 is completion of at least one project course: CSE 3901, CSE 3902, or CSE 3903."
+  },
+  {
+    "id": "eval-09",
+    "category": "prerequisites",
+    "question": "What is required before taking Survey of Artificial Intelligence I CSE 3521?",
+    "expected_course_codes": ["CSE 3521", "CSE 2331"],
+    "expected_keywords": ["2331"],
+    "expected_source_types": ["course_catalog"],
+    "ground_truth_answer": "Prerequisite for CSE 3521 is CSE 2331 (Foundations II: Data Structures and Algorithms)."
+  },
+  {
+    "id": "eval-10",
+    "category": "prerequisites",
+    "question": "What do I need to take Database Systems CSE 3241?",
+    "expected_course_codes": ["CSE 3241", "CSE 2231", "CSE 2321"],
+    "expected_keywords": ["2231", "2321"],
+    "expected_source_types": ["course_catalog"],
+    "ground_truth_answer": "Prerequisites for CSE 3241 are CSE 2231 (Software II) and CSE 2321 (Foundations I)."
+  },
+  {
+    "id": "eval-11",
+    "category": "specialization",
+    "question": "Which electives count toward the AI specialization?",
+    "expected_course_codes": ["CSE 3521"],
+    "expected_keywords": ["3521", "5521", "5522"],
+    "expected_source_types": ["degree_checklist"],
+    "ground_truth_answer": "Courses counting toward the AI specialization include CSE 3521 (Survey of AI I), CSE 5521 (Advanced AI), CSE 5522 (Machine Learning), and CSE 3541 (Game & Animation Techniques)."
+  },
+  {
+    "id": "eval-12",
+    "category": "specialization",
+    "question": "What are the core requirements for the Software Engineering specialization track?",
+    "expected_course_codes": ["CSE 3231"],
+    "expected_keywords": ["3231", "3232"],
+    "expected_source_types": ["degree_checklist"],
+    "ground_truth_answer": "The Software Engineering track requires CSE 3231 (Software Engineering Techniques) and CSE 3232 (Software Requirements Analysis), with electives like CSE 3241, CSE 5236, and CSE 3461."
+  },
+  {
+    "id": "eval-13",
+    "category": "specialization",
+    "question": "What courses are in the Systems specialization track?",
+    "expected_course_codes": ["CSE 3461"],
+    "expected_keywords": ["3461", "5441"],
+    "expected_source_types": ["degree_checklist"],
+    "ground_truth_answer": "The Systems specialization includes courses like CSE 3461 (Networking), CSE 5441 (Parallel Computing), and junior project CSE 3903."
+  },
+  {
+    "id": "eval-14",
+    "category": "specialization",
+    "question": "What math courses are required for the AI track at Ohio State?",
+    "expected_course_codes": [],
+    "expected_keywords": ["3470", "2568"],
+    "expected_source_types": ["degree_checklist"],
+    "ground_truth_answer": "Supporting math for the AI specialization includes STAT 3470 (Probability and Statistics for Engineers) and MATH 2568 (Linear Algebra)."
+  },
+  {
+    "id": "eval-15",
+    "category": "capstone",
+    "question": "What are the prerequisites for the software capstone CSE 5911?",
+    "expected_course_codes": ["CSE 5911"],
+    "expected_keywords": ["3231", "2501"],
+    "expected_source_types": ["course_catalog", "degree_checklist"],
+    "ground_truth_answer": "Prerequisites for CSE 5911 are CSE 3231 (or 5231), a 390x project course (CSE 3901/3902/3903), CSE 2501 (Ethics), and completion of the Second Writing requirement."
+  },
+  {
+    "id": "eval-16",
+    "category": "capstone",
+    "question": "What capstone options exist for AI specialization students?",
+    "expected_course_codes": ["CSE 5914"],
+    "expected_keywords": ["5914"],
+    "expected_source_types": ["degree_checklist"],
+    "ground_truth_answer": "Recommended capstone options for AI students include CSE 5914 (Knowledge-Based Systems Capstone) and CSE 5912 (Game Design Capstone)."
+  },
+  {
+    "id": "eval-17",
+    "category": "capstone",
+    "question": "What prerequisites do I need for the game design capstone CSE 5912?",
+    "expected_course_codes": ["CSE 5912"],
+    "expected_keywords": ["3902", "3541"],
+    "expected_source_types": ["course_catalog"],
+    "ground_truth_answer": "Prerequisites for CSE 5912 are CSE 3541 or CSE 3902, along with CSE 2501 and the Second Writing requirement."
+  },
+  {
+    "id": "eval-18",
+    "category": "capstone",
+    "question": "How many credits is the CSE senior capstone project?",
+    "expected_course_codes": [],
+    "expected_keywords": ["4", "credit"],
+    "expected_source_types": ["degree_checklist", "course_catalog"],
+    "ground_truth_answer": "The senior capstone project course is 4.0 credit hours."
+  },
+  {
+    "id": "eval-19",
+    "category": "core_requirement",
+    "question": "What are the common core computing courses for BS CSE?",
+    "expected_course_codes": ["CSE 2221", "CSE 2231", "CSE 2321"],
+    "expected_keywords": ["2221", "2231", "2321", "2331", "2421", "2431", "2501"],
+    "expected_source_types": ["degree_checklist"],
+    "ground_truth_answer": "BS CSE core courses include CSE 2221, 2231, 2321, 2331, 2421, 2431, 2501, and one junior project (CSE 3901, 3902, or 3903)."
+  },
+  {
+    "id": "eval-20",
+    "category": "core_requirement",
+    "question": "Which courses can fulfill the junior project requirement in CSE?",
+    "expected_course_codes": ["CSE 3901", "CSE 3902", "CSE 3903"],
+    "expected_keywords": ["3901", "3902", "3903"],
+    "expected_source_types": ["degree_checklist", "course_catalog"],
+    "ground_truth_answer": "The junior project requirement can be satisfied by CSE 3901 (Web Applications), CSE 3902 (Interactive Systems), or CSE 3903 (System Software)."
+  },
+  {
+    "id": "eval-21",
+    "category": "course_detail",
+    "question": "How many credit hours is CSE 2221 and what terms is it offered?",
+    "expected_course_codes": ["CSE 2221"],
+    "expected_keywords": ["4", "Autumn", "Spring"],
+    "expected_source_types": ["course_catalog"],
+    "ground_truth_answer": "CSE 2221 is 4.0 credit hours and is typically offered in Autumn, Spring, and Summer."
+  },
+  {
+    "id": "eval-22",
+    "category": "course_detail",
+    "question": "What programming language is used in CSE 3901 Web Applications?",
+    "expected_course_codes": ["CSE 3901"],
+    "expected_keywords": ["Ruby", "Rails"],
+    "expected_source_types": ["course_catalog"],
+    "ground_truth_answer": "CSE 3901 primarily uses Ruby on Rails along with HTML, CSS, and JavaScript for full-stack web development."
+  },
+  {
+    "id": "eval-23",
+    "category": "course_detail",
+    "question": "What is covered in Computer Networking CSE 3461?",
+    "expected_course_codes": ["CSE 3461"],
+    "expected_keywords": ["TCP/IP", "socket", "network"],
+    "expected_source_types": ["course_catalog"],
+    "ground_truth_answer": "CSE 3461 covers computer networks, layered architectures, TCP/IP protocols, socket programming, and routing algorithms."
+  },
+  {
+    "id": "eval-24",
+    "category": "prerequisites",
+    "question": "What are the prerequisites for Advanced AI CSE 5521?",
+    "expected_course_codes": ["CSE 5521", "CSE 3521"],
+    "expected_keywords": ["3521", "3470"],
+    "expected_source_types": ["course_catalog"],
+    "ground_truth_answer": "Prerequisites for CSE 5521 are CSE 3521 (Survey of AI I) and STAT 3470 (or Math 4530)."
+  },
+  {
+    "id": "eval-25",
+    "category": "prerequisites",
+    "question": "What do I need before taking Machine Learning CSE 5522?",
+    "expected_course_codes": ["CSE 5522", "CSE 3521"],
+    "expected_keywords": ["3521", "2568"],
+    "expected_source_types": ["course_catalog"],
+    "ground_truth_answer": "Prerequisites for CSE 5522 are CSE 3521, STAT 3470 (or Math 4530), and MATH 2568 (Linear Algebra)."
+  }
+]
