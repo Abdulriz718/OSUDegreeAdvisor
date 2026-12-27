@@ -29,6 +29,9 @@ def fake_llm(monkeypatch):
     class Handler(BaseHTTPRequestHandler):
         def do_POST(self):
             state["requests"].append(json.loads(self.rfile.read(int(self.headers["Content-Length"]))))
+            if state["behavior"] == "busy" and len(state["requests"]) == 1:
+                self.send_error(429)  # rate limited once, then fine
+                return
             if state["behavior"] == "error":
                 self.send_error(500)
                 return

@@ -209,7 +209,7 @@ def stream_answer(request: ChatRequest) -> Iterator[dict]:
         "retrieval_ms": retrieval_ms,
     }
 
-    text, mode, notice, first_token_ms = "", "catalog", None, None
+    text, mode, notice, llm_error, first_token_ms = "", "catalog", None, None, None
     if facts.sources and settings.llm_enabled:
         try:
             for token in _stream_llm(_messages(request, facts)):
@@ -219,7 +219,8 @@ def stream_answer(request: ChatRequest) -> Iterator[dict]:
                 text += token
                 yield {"type": "token", "content": token}
         except openai.OpenAIError as error:
-            logger.warning("LLM call failed: %s", type(error).__name__)
+            llm_error = type(error).__name__
+            logger.warning("LLM call failed: %s", llm_error)
             notice = "The language model was unavailable, so this is straight from the catalog."
             if text:
                 notice = "The language model stopped partway, so the catalog text follows."
@@ -233,6 +234,6 @@ def stream_answer(request: ChatRequest) -> Iterator[dict]:
     valid = {s.number for s in sources}
     cited = sorted({int(n) for n in re.findall(r"\[(\d+)\]", text)} & valid)
     yield {
-        "type": "done", "mode": mode, "notice": notice, "cited": cited,
+        "type": "done", "mode": mode, "notice": notice, "llm_error": llm_error, "cited": cited,
         "first_token_ms": first_token_ms, "total_ms": round((time.perf_counter() - start) * 1000, 1),
     }

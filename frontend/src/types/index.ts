@@ -30,6 +30,7 @@ export type ChatEvent =
       type: "done";
       mode: "llm" | "catalog";
       notice: string | null;
+      llm_error: string | null;
       cited: number[];
       first_token_ms: number | null;
       total_ms: number;

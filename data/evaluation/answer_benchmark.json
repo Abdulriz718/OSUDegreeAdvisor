@@ -1,35 +1,38 @@
 [
  {
   "id": "a01",
-  "mode": "catalog",
-  "first_token_ms": null,
-  "total_ms": 1099.7,
+  "mode": "llm",
+  "llm_error": null,
+  "first_token_ms": 1650.2,
+  "total_ms": 1863.8,
   "checks": {
    "source": true,
    "cited": true,
    "grounded": true,
    "verdict": true
   },
-  "answer": "Your courses are enough for **CSE 2421** (Systems I: Introduction to Low-Level Programming and Computer Organization). Confirm these before enrolling:\n\n- enrollment in CSE, CIS, Data Analytics, Music (BS), Eng Physics, or Math major\n\nOSU's wording: Prereq: 2122, 2123, or 2231; and 2321 or Math 2566; and enrollment in CSE, CIS, Data Analytics, Music (BS), Eng Physics, or Math major. [1]"
+  "answer": "Your courses are enough for **CSE 2421** (Systems I: Introduction to Low-Level Programming and Computer Organization). Confirm these before enrolling:\n\n- enrollment in CSE, CIS, Data Analytics, Music (BS), Eng Physics, or Math major [1]\n\nYes, you can take CSE 2421 because it requires CSE 2122, 2123, or 2231 (you have 2231) and CSE 2321 or Math 2566 (you have 2321) [1]."
  },
  {
   "id": "a02",
-  "mode": "catalog",
-  "first_token_ms": null,
-  "total_ms": 13.9,
+  "mode": "llm",
+  "llm_error": null,
+  "first_token_ms": 1436.2,
+  "total_ms": 2005.9,
   "checks": {
    "source": true,
    "cited": true,
    "grounded": true,
    "verdict": true
   },
-  "answer": "Yes, based on what you listed, you can take **CSE 2421** (Systems I: Introduction to Low-Level Programming and Computer Organization).\n\nOSU's wording: Prereq: 2122, 2123, or 2231; and 2321 or Math 2566; and enrollment in CSE, CIS, Data Analytics, Music (BS), Eng Physics, or Math major. [1]"
+  "answer": "Yes, based on what you listed, you can take **CSE 2421** (Systems I: Introduction to Low-Level Programming and Computer Organization) [1]. \n\nYou meet the prerequisites for **CSE 2421: Systems I: Introduction to Low-Level Programming and Computer Organization** because you are a CSE major with credit for **CSE 2231 (Software II: Software Development and Design)** and **CSE 2321 (Foundations I: Discrete Structures)** [1, 3, 4]."
  },
  {
   "id": "a03",
   "mode": "catalog",
+  "llm_error": "InternalServerError",
   "first_token_ms": null,
-  "total_ms": 55.5,
+  "total_ms": 369.4,
   "checks": {
    "source": true,
    "cited": true,
@@ -40,126 +43,136 @@
  },
  {
   "id": "a04",
-  "mode": "catalog",
-  "first_token_ms": null,
-  "total_ms": 9.7,
+  "mode": "llm",
+  "llm_error": null,
+  "first_token_ms": 842.1,
+  "total_ms": 886.6,
   "checks": {
    "source": true,
-   "cited": true,
+   "cited": false,
    "grounded": true,
    "verdict": true
   },
-  "answer": "Yes, based on what you listed, you can take **CSE 2221** (Software I: Software Components).\n\nOSU's wording: Prereq: 1212, 1221, 1222, 1223, 1224, Engr 1221, 1281.01H, 1281.02H, or CSE Placement Level A. Prereq or concur: Math 1151, 1161.01, or 1161.02. Not open to students with credit for 5022. [1]"
+  "answer": "Yes, based on what you listed, you can take **CSE 2221** (Software I: Software Components).\n\nYou meet the prerequisites for CSE 2221: you have credit for CSE 1223 (Introduction to Computer Programming in Java), and Math 1151 can be taken as a prerequisite or corequisite (concurrently) [1, 2]."
  },
  {
   "id": "a05",
-  "mode": "catalog",
-  "first_token_ms": null,
-  "total_ms": 33.6,
+  "mode": "llm",
+  "llm_error": null,
+  "first_token_ms": 1094.1,
+  "total_ms": 1176.4,
   "checks": {
    "source": true,
    "cited": true,
    "grounded": true,
    "verdict": true
   },
-  "answer": "Not yet. To take **CSE 2331** (Foundations II: Data Structures and Algorithms) you still need:\n\n- CSE 2321\n- STAT 3460 or STAT 3470 or STAT 3201\n\nAlso confirm:\n\n- enrollment in CSE, CIS, ECE, Data Analytics, Math majors or CS minor\n\nOSU's wording: Prereq: 2122, 2123, 2124 or 2231; and 2321; and Stat 3460, 3470 or 3201; and enrollment in CSE, CIS, ECE, Data Analytics, Math majors or CS minor. Not open to students with credit for 5331. [1]"
+  "answer": "Not yet. To take **CSE 2331** (Foundations II: Data Structures and Algorithms) you still need:\n\n- CSE 2321 [1]\n- STAT 3460 or STAT 3470 or STAT 3201 [1]\n\nAlso confirm:\n\n- enrollment in CSE, CIS, ECE, Data Analytics, Math majors or CS minor [1]"
  },
  {
   "id": "a06",
-  "mode": "catalog",
-  "first_token_ms": null,
-  "total_ms": 59.4,
+  "mode": "llm",
+  "llm_error": null,
+  "first_token_ms": 2389.4,
+  "total_ms": 2418.8,
   "checks": {
    "source": true,
-   "cited": true,
+   "cited": false,
    "grounded": true,
    "verdict": true
   },
-  "answer": "Yes, based on what you listed, you can take **CSE 5526** (Introduction to Neural Networks).\n\nOSU's wording: Prereq: 3521 or 5521. Not open to students with credit for 779. [1]"
+  "answer": "Yes, based on what you listed, you can take **CSE 5526** (Introduction to Neural Networks).\n\nCSE 3521 is listed as a prerequisite for CSE 5526 [1, 2]."
  },
  {
   "id": "a07",
-  "mode": "catalog",
-  "first_token_ms": null,
-  "total_ms": 43.6,
+  "mode": "llm",
+  "llm_error": null,
+  "first_token_ms": 628.6,
+  "total_ms": 776.5,
   "checks": {
    "source": true,
    "cited": true,
    "grounded": true,
    "verdict": true
   },
-  "answer": "Yes, based on what you listed, you can take **CSE 3231** (Software Engineering Techniques).\n\nOSU's wording: Prereq: 3901 or 3902 or 3903. Not open to students with credit for 5231 (757). [1]"
+  "answer": "Yes, based on what you listed, you can take **CSE 3231** (Software Engineering Techniques) [Eligibility check]. \n\nHaving credit for CSE 3901 satisfies the prerequisite of taking 3901 (or 3902 or 3903) required for CSE 3231 [1]."
  },
  {
   "id": "a08",
-  "mode": "catalog",
-  "first_token_ms": null,
-  "total_ms": 21.3,
+  "mode": "llm",
+  "llm_error": null,
+  "first_token_ms": 2567.6,
+  "total_ms": 2710.3,
   "checks": {
    "source": true,
    "cited": true,
    "grounded": true,
    "verdict": true
   },
-  "answer": "Not yet. To take **CSE 5911** (Capstone Design: Software Applications) you still need:\n\n- CSE 3231 or CSE 5231\n- CSE 2501 or PHILOS 1338 or PHILOS 2338\n- CSE 3901 or CSE 3902 or CSE 3903\n- GENED 1201 or GENED 2601\n\nAlso confirm:\n\n- GE writing and comm course: level 2, or GE foundation writing and info literacy course\n\nOSU's wording: Prereq: 3231 or 5231; and 2501, or Philos 1338 or 2338; and CSE 3901, 3902 or 3903; and GenEd 1201 or 2601; and GE writing and comm course: level 2, or GE foundation writing and info literacy course; or Grad standing. [1]"
+  "answer": "Not yet. To take CSE 5911 (Capstone Design: Software Applications) you still need CSE 3231 or CSE 5231, along with several other requirements [1]."
  },
  {
   "id": "a09",
-  "mode": "catalog",
-  "first_token_ms": null,
-  "total_ms": 37.4,
+  "mode": "llm",
+  "llm_error": null,
+  "first_token_ms": 3376.3,
+  "total_ms": 3404.5,
   "checks": {
    "source": true,
-   "cited": true,
+   "cited": false,
    "grounded": true,
    "verdict": true
   },
-  "answer": "No, you can't take **CSE 2331** (Foundations II: Data Structures and Algorithms): it is not open to students with credit for CSE 5331.\n\nOSU's wording: Prereq: 2122, 2123, 2124 or 2231; and 2321; and Stat 3460, 3470 or 3201; and enrollment in CSE, CIS, ECE, Data Analytics, Math majors or CS minor. Not open to students with credit for 5331. [1]"
+  "answer": "No, you can't take **CSE 2331** (Foundations II: Data Structures and Algorithms): it is not open to students with credit for CSE 5331 [1, Eligibility check]."
  },
  {
   "id": "a10",
-  "mode": "catalog",
-  "first_token_ms": null,
-  "total_ms": 11.7,
+  "mode": "llm",
+  "llm_error": null,
+  "first_token_ms": 739.2,
+  "total_ms": 811.5,
   "checks": {
    "source": true,
-   "cited": true,
+   "cited": false,
    "grounded": true,
    "verdict": true
   },
-  "answer": "Yes, based on what you listed, you can take **CSE 5544** (Introduction to Data Visualization).\n\nOSU's wording: Prereq: 5361, Stat 3301, 3541, or 5541. Not open to students with credit for 694L. [1]"
+  "answer": "Yes, based on what you listed, you can take **CSE 5544** (Introduction to Data Visualization) [Eligibility check, 1]. You will be allowed in because completion of CSE 3541 fulfills the prerequisite requirement for CSE 5544 [1, 2]."
  },
  {
   "id": "a11",
-  "mode": "catalog",
-  "first_token_ms": null,
-  "total_ms": 26.2,
+  "mode": "llm",
+  "llm_error": null,
+  "first_token_ms": 1572.9,
+  "total_ms": 1669.7,
   "checks": {
    "source": true,
    "cited": true,
    "grounded": true,
    "verdict": true
   },
-  "answer": "Not yet. To take **CSE 3244** (Data Management in the Cloud) you still need:\n\n- enrollment in CSE, CIS, or Data Analytics major\n\nOSU's wording: Prereq: 3241 or 5241; and 2421 or 3430; and enrollment in CSE, CIS, or Data Analytics major. [1]"
+  "answer": "Not yet. To take **CSE 3244** (Data Management in the Cloud) you still need:\n\n- enrollment in CSE, CIS, or Data Analytics major [1]\n\nEligibility check: Not yet. To take **CSE 3244** (Data Management in the Cloud) you still need:\n\n- enrollment in CSE, CIS, or Data Analytics major [1]"
  },
  {
   "id": "a12",
-  "mode": "catalog",
-  "first_token_ms": null,
-  "total_ms": 44.0,
+  "mode": "llm",
+  "llm_error": null,
+  "first_token_ms": 2175.6,
+  "total_ms": 2417.7,
   "checks": {
    "source": true,
    "cited": true,
    "grounded": true,
    "verdict": true
   },
-  "answer": "Yes, based on what you listed, you can take **CSE 5526** (Introduction to Neural Networks).\n\nOSU's wording: Prereq: 3521 or 5521. Not open to students with credit for 779. [1]"
+  "answer": "Yes, based on what you listed, you can take **CSE 5526** (Introduction to Neural Networks).\n\n* **Eligibility check:** Yes, based on what you listed, you can take **CSE 5526** (Introduction to Neural Networks) [Eligibility check].\n* **Prerequisites:** CSE 5526 requires CSE 3521 (or 5521) [1]. Since you finished CSE 3521, you meet the prerequisite for CSE 5526: Introduction to Neural Networks [1, 2]."
  },
  {
   "id": "a13",
   "mode": "catalog",
+  "llm_error": "APITimeoutError",
   "first_token_ms": null,
-  "total_ms": 100.8,
+  "total_ms": 4036.1,
   "checks": {
    "source": true,
    "cited": true,
@@ -170,230 +183,248 @@
  },
  {
   "id": "a14",
-  "mode": "catalog",
-  "first_token_ms": null,
-  "total_ms": 28.8,
+  "mode": "llm",
+  "llm_error": null,
+  "first_token_ms": 1026.0,
+  "total_ms": 1125.3,
   "checks": {
    "source": true,
-   "cited": true,
+   "cited": false,
    "grounded": true,
    "verdict": true
   },
-  "answer": "Yes, based on what you listed, you can take **CSE 5243** (Introduction to Data Mining).\n\nOSU's wording: Prereq: 3241 or 5241; and 2331, 5331, Stat 3301, or ISE 3200; and enrollment in CSE, CIS, ECE, Data Analytics, or ISE major. [1]"
+  "answer": "Yes, based on what you listed, you can take **CSE 5243** (Introduction to Data Mining) [Eligibility check].\n\nYes, you"
  },
  {
   "id": "a15",
-  "mode": "catalog",
-  "first_token_ms": null,
-  "total_ms": 20.3,
+  "mode": "llm",
+  "llm_error": null,
+  "first_token_ms": 674.9,
+  "total_ms": 2910.7,
   "checks": {
    "source": true,
    "cited": true,
    "grounded": true,
    "verdict": true
   },
-  "answer": "Yes, based on what you listed, you can take **CSE 5433** (Operating Systems Laboratory).\n\nOSU's wording: Prereq: 2431 or 5431. Not open to students with credit for 662. [1]"
+  "answer": "Yes, based on what you listed, you can take **CSE 5433** (Operating Systems Laboratory).\n\nEligibility check: Yes, based on what you listed, you can take **CSE 5433** (Operating Systems Laboratory) [1]. \n\nYou are eligible because CSE 5433 requires a prerequisite of CSE 2431 (or 5431), and you have taken CSE 2431 [1, 2]. While CSE 5433 was recently listed in Spring 2027, \"Listed in\" terms do not promise future availability [1]."
  },
  {
   "id": "a16",
-  "mode": "catalog",
-  "first_token_ms": null,
-  "total_ms": 16.5,
+  "mode": "llm",
+  "llm_error": null,
+  "first_token_ms": 742.0,
+  "total_ms": 1119.4,
   "checks": {
    "source": true,
    "cited": true,
    "grounded": true,
    "facts": true
   },
-  "answer": "Information and Computation Assurance is the cybersecurity specialization. It requires CSE 3241, CSE 3461, CSE 3901, CSE 4471 Information Security, CSE 5473 Network Security and CSE 5474 Software Security. CSE 5351 and CSE 5472 are recommended. [1]"
+  "answer": "The Information and Computation Assurance specialization (the cybersecurity specialization) requires the following courses:\n* CSE 3241 [1]\n* CSE 3461 [1]\n* CSE 3901 [1]\n* CSE 4471 Information Security [1]\n* CSE 5473 Network Security [1]\n* CSE 5474 Software Security [1]\n\nAdditionally, CSE 5351 and CSE 5472 are recommended [1]."
  },
  {
   "id": "a17",
-  "mode": "catalog",
-  "first_token_ms": null,
-  "total_ms": 13.9,
+  "mode": "llm",
+  "llm_error": null,
+  "first_token_ms": 699.0,
+  "total_ms": 983.0,
   "checks": {
    "source": true,
    "cited": true,
    "grounded": true,
    "facts": true
   },
-  "answer": "The Software Engineering specialization requires CSE 3231 and CSE 3232, plus one of: CSE 3321 Automata, CSE 5234 Distributed Enterprise Computing, CSE 5235 Applied Enterprise Architectures, CSE 5236 Mobile Application Development, or CSE 5474 Software Security. [1]"
+  "answer": "The Software Engineering specialization requires CSE 3231 and CSE 3232, plus one of the following courses: CSE 3321 Automata, CSE 5234 Distributed Enterprise Computing, CSE 5235 Applied Enterprise Architectures, CSE 5236 Mobile Application Development, or CSE 5474 Software Security [1]."
  },
  {
   "id": "a18",
-  "mode": "catalog",
-  "first_token_ms": null,
-  "total_ms": 14.2,
+  "mode": "llm",
+  "llm_error": null,
+  "first_token_ms": 833.8,
+  "total_ms": 845.6,
   "checks": {
    "source": true,
    "cited": true,
    "grounded": true,
    "facts": true
   },
-  "answer": "BS CSE students need 17 credit hours of technical electives, at least 9 of them in CSE. The chosen specialization determines some of those 9 hours. The remaining 8 hours can be CSE courses at the 3000 level or higher that do not already count toward a requirement, or approved non-CSE courses at the 2000 level or higher. A non-CSE course qualifies if it is part of a completed minor, is on the pre-approved list, or is approved by petition. [1]"
+  "answer": "BS CSE students need 17 credit hours of technical electives, with at least 9 of those hours coming from CSE [1]."
  },
  {
   "id": "a19",
-  "mode": "catalog",
-  "first_token_ms": null,
-  "total_ms": 12.4,
+  "mode": "llm",
+  "llm_error": null,
+  "first_token_ms": 795.3,
+  "total_ms": 1008.9,
   "checks": {
    "source": true,
    "cited": true,
    "grounded": true,
    "facts": true
   },
-  "answer": "Every BS CSE student completes one 4-credit capstone: CSE 5911 Software Applications, CSE 5912 Game Design and Development, CSE 5913 Computer Animation, CSE 5914 Knowledge-Based Systems, or CSE 5915 Information Systems. CSE 5912 and CSE 5913 count as electives in the graphics and game design specialization; CSE 5914 counts as an elective in the AI specialization. [1]"
+  "answer": "Every BS CSE student completes one 4-credit capstone [1]:\n- CSE 5911 Software Applications [1, 5]\n- CSE 5912 Game Design and Development [1, 7]\n- CSE 5913 Computer Animation [1]\n- CSE 5914 Knowledge-Based Systems [1]\n- CSE 5915 Information Systems [1, 6]\n\nAdditionally, CSE 5917.01H / CSE 5917.02H (Capstone Design: Integrated Business and Engineering Software Innovation) is required for IBE-SI students [3, 4]."
  },
  {
   "id": "a20",
-  "mode": "catalog",
-  "first_token_ms": null,
-  "total_ms": 13.7,
+  "mode": "llm",
+  "llm_error": null,
+  "first_token_ms": 752.3,
+  "total_ms": 843.1,
   "checks": {
    "source": true,
    "cited": true,
    "grounded": true,
    "facts": true
   },
-  "answer": "All BS CSE students take these eight core courses: CSE 2221 Software I (4 credits), CSE 2231 Software II (4), CSE 2321 Foundations I (3), CSE 2331 Foundations II (3), CSE 2421 Systems I (4), CSE 2431 Systems II (3), CSE 3341 Principles of Programming Languages (3), and CSE 2501 Social, Ethical, and Professional Issues (1) or Philos 2338. [1]"
+  "answer": "All BS CSE students take the following eight core courses:\n* CSE 2221 Software I (4 credits) [1]\n* CSE 2231 Software II (4 credits) [1]\n* CSE 2321 Foundations I (3 credits) [1]\n* CSE 2331 Foundations II (3 credits) [1]\n* CSE 2421 Systems I (4 credits) [1]\n* CSE 2431 Systems II (3 credits) [1]\n* CSE 3341 Principles of Programming Languages (3 credits) [1]\n* CSE 2501 Social, Ethical, and Professional Issues (1 credit) or Philos 2338 [1]"
  },
  {
   "id": "a21",
-  "mode": "catalog",
-  "first_token_ms": null,
-  "total_ms": 14.5,
+  "mode": "llm",
+  "llm_error": null,
+  "first_token_ms": 2184.4,
+  "total_ms": 2235.2,
   "checks": {
    "source": true,
    "cited": true,
    "grounded": true,
    "facts": true
   },
-  "answer": "BS CSE majors also take ECE 2060 Introduction to Digital Logic (3 credits), ECE 2360 Electronics for CSE Majors (3), Math 2568 Linear Algebra (3), Math 3345 Foundations of Higher Mathematics (3) and Stat 3470 Probability and Statistics for Engineers (3). ECE 2360 is required for students who entered the program in or after Autumn 2022; earlier students may take ECE 2020. [1]"
+  "answer": "Yes, Math 2568 Linear Algebra (3 credits) is required for BS CSE majors outside of CSE [1]."
  },
  {
   "id": "a22",
-  "mode": "catalog",
-  "first_token_ms": null,
-  "total_ms": 12.6,
+  "mode": "llm",
+  "llm_error": null,
+  "first_token_ms": 784.5,
+  "total_ms": 1193.7,
   "checks": {
    "source": true,
    "cited": true,
    "grounded": true,
    "facts": true
   },
-  "answer": "The Computer Graphics and Game Design specialization requires CSE 3541 and CSE 3902, plus one of: CSE 5542 Real-Time Rendering, CSE 5543 Geometric Modeling, CSE 5544 Data Visualization, CSE 5545 Advanced Computer Graphics, CSE 5546 Virtual Reality, or the CSE 5912 or CSE 5913 capstone. [1]"
+  "answer": "The Computer Graphics and Game Design specialization requires:\n* CSE 3541 and CSE 3902 [1].\n* One of the following: CSE 5542 Real-Time Rendering, CSE 5543 Geometric Modeling, CSE 5544 Data Visualization, CSE 5545 Advanced Computer Graphics, CSE 5546 Virtual Reality, or the CSE 5912 or CSE 5913 capstone [1]."
  },
  {
   "id": "a23",
-  "mode": "catalog",
-  "first_token_ms": null,
-  "total_ms": 13.5,
+  "mode": "llm",
+  "llm_error": null,
+  "first_token_ms": 1037.8,
+  "total_ms": 1347.2,
   "checks": {
    "source": true,
    "cited": true,
    "grounded": true,
    "facts": true
   },
-  "answer": "No more than 2 of CSE 4251, 4252, 4253 and 4256 (the one-credit S/U programming language courses) may count toward technical electives. No more than 6 hours total of CSE 4193, 4998 and 4999 (individual studies, undergraduate research and thesis research) may count. [1]"
+  "answer": "Yes, individual studies and research can count toward technical electives, but with limits [1]. No more than 6 hours total of CSE 4193 (Individual Studies in Computer Science and Engineering), 4998 (undergraduate research), and 4999 (thesis research) may count as technical electives [1]."
  },
  {
   "id": "a24",
-  "mode": "catalog",
-  "first_token_ms": null,
-  "total_ms": 13.1,
+  "mode": "llm",
+  "llm_error": null,
+  "first_token_ms": 932.6,
+  "total_ms": 1100.7,
   "checks": {
    "source": true,
    "cited": true,
    "grounded": true,
    "facts": true
   },
-  "answer": "The graduation application is due by the second Friday of the term before the one you graduate in. During the graduation term, BS CSE students must also complete the POCAT exit test. [1]"
+  "answer": "To graduate with a BS CSE, you must submit your graduation application by the second Friday of the term before the one you graduate in, and complete the POCAT exit test during your graduation term [1]."
  },
  {
   "id": "a25",
-  "mode": "catalog",
-  "first_token_ms": null,
-  "total_ms": 9.2,
+  "mode": "llm",
+  "llm_error": null,
+  "first_token_ms": 887.3,
+  "total_ms": 1009.7,
   "checks": {
    "source": true,
    "cited": true,
    "grounded": true,
    "facts": true
   },
-  "answer": "The Computer Networking specialization requires CSE 3461 plus two of: CSE 5432 Mobile Handset Systems, CSE 5462 Network Programming, CSE 5463 Wireless Networking, CSE 5472 Information Security Projects, or CSE 5473 Network Security. CSE 3901 and CSE 5351 are recommended. [1]"
+  "answer": "The Computer Networking specialization requires CSE 3461 (Computer Networking and Internet Technologies) plus two courses chosen from the following:\n* CSE 5432 (Mobile Handset Systems)\n* CSE 5462 (Network Programming)\n* CSE 5463 (Wireless Networking)\n* CSE 5472 (Information Security Projects)\n* CSE 5473 (Network Security)\n\nAdditionally, CSE 3901 and CSE 5351 are recommended [1]."
  },
  {
   "id": "a26",
-  "mode": "catalog",
-  "first_token_ms": null,
-  "total_ms": 7.2,
+  "mode": "llm",
+  "llm_error": null,
+  "first_token_ms": 1258.0,
+  "total_ms": 1464.9,
   "checks": {
    "source": true,
    "cited": true,
    "grounded": true,
    "facts": true
   },
-  "answer": "**CSE 3341: Principles of Programming Languages** (3 credits) [1]\n\nFormal languages and grammars; recursive descent parsing; data types, expressions, control structures, parameter passing; compilers and interpreters; memory management; functional programming principles.\n\nPrereq: 2231, 2331 (680), and 2421, and 3901 (560), 3902, or 3903. Not open to students with credit for 5341 (655).\n\nListed in: Summer 2026, Autumn 2026, Spring 2027"
+  "answer": "The prerequisites for CSE 3341: Principles of Programming Languages are CSE 2231, 2331 (680), and 2421, and 3901 (560), 3902, or 3903 [1]."
  },
  {
   "id": "a27",
-  "mode": "catalog",
-  "first_token_ms": null,
-  "total_ms": 5.1,
+  "mode": "llm",
+  "llm_error": null,
+  "first_token_ms": 1173.0,
+  "total_ms": 1178.0,
   "checks": {
    "source": true,
    "cited": true,
    "grounded": true,
    "facts": true
   },
-  "answer": "**CSE 3902: Project: Design, Development, and Documentation of Interactive Systems** (4 credits) [1]\n\nIntensive group project involving design, development, and documentation of an interactive software system, a 2D interactive game; communication skills emphasized; builds programming maturity.\n\nPrereq: 2231; and 2321; and 2421 or 3430, or 2451 and ECE 2560; and enrollment in CSE, CIS, ECE, Music (BS), or Data Analytics major.\n\nListed in: Autumn 2026, Spring 2027"
+  "answer": "CSE 3902 is 4 credits [1]."
  },
  {
   "id": "a28",
-  "mode": "catalog",
-  "first_token_ms": null,
-  "total_ms": 4.8,
+  "mode": "llm",
+  "llm_error": null,
+  "first_token_ms": 828.3,
+  "total_ms": 868.9,
   "checks": {
    "source": true,
    "cited": true,
    "grounded": true,
    "facts": true
   },
-  "answer": "**CSE 5474: Software Security** (3 credits) [1]\n\nSoftware security fundamentals, secure coding principles and practices, common software vulnerabilities, memory exploits (shell code), vulnerability analysis (e.g., reverse engineering, fuzzing and symbolic execution), and defenses against common vulnerability exploitation.\n\nPrereq: 2431, or Grad standing.\n\nListed in: Spring 2027"
+  "answer": "To take CSE 5474: Software Security, you need either CSE 2431 or Graduate standing [1]."
  },
  {
   "id": "a29",
-  "mode": "catalog",
-  "first_token_ms": null,
-  "total_ms": 5.8,
+  "mode": "llm",
+  "llm_error": null,
+  "first_token_ms": 1040.3,
+  "total_ms": 1188.9,
   "checks": {
    "source": true,
    "cited": true,
    "grounded": true,
    "facts": true
   },
-  "answer": "**CSE 3903: Project: Design, Development, and Documentation of System Software** (4 credits) [1]\n\nIntensive group project involving design, development, and documentation of system software including an assembler and a linking loader; communication skills emphasized; builds programming maturity.\n\nPrereq: 2231; and 2321; and 2421 or 3430, or 2451 and ECE 2560; and enrollment in CSE, CIS, ECE, or Data Analytics major.\n\nListed in: Autumn 2026"
+  "answer": "Based on the provided sources, the text only lists CSE 3903 as being scheduled in Autumn 2026 [1]. \"Listed in\" shows recent terms a course was scheduled, but it does not promise future terms [1]. The sources do not explicitly answer whether it is offered in the spring, so you should ask an academic advisor."
  },
  {
   "id": "a30",
-  "mode": "catalog",
-  "first_token_ms": null,
-  "total_ms": 5.2,
+  "mode": "llm",
+  "llm_error": null,
+  "first_token_ms": 886.6,
+  "total_ms": 997.8,
   "checks": {
    "source": true,
    "cited": true,
    "grounded": true,
    "facts": true
   },
-  "answer": "**CSE 3241: Introduction to Database Systems** (3 credits) [1]\n\nDatabase systems use, logical design, entity-relationship model, normalization, query languages and SQL, relational algebra and calculus, object relational databases, XML, active databases; database design project.\n\nPrereq: 2122, 2123, 2124 or 2231; and 2321, or 2111 and Math 2366; and enrollment in CSE, CIS, ISE, Data Analytics, ECE, Engr Physics, Business Info Sys majors, or CS minor. Not open to students with credit for 5241.\n\nListed in: Summer 2026, Autumn 2026, Spring 2027"
+  "answer": "The prerequisites for CSE 3241: Introduction to Database Systems are:\n* Completion of CSE 2122, 2123, 2124, or 2231; AND CSE 2321, or CSE 2111 and Math 2366 [1].\n* Enrollment in the CSE, CIS, ISE, Data Analytics, ECE, Engr Physics, or Business Info Sys majors, or the CS minor [1]."
  },
  {
   "id": "a31",
   "mode": "catalog",
+  "llm_error": null,
   "first_token_ms": null,
-  "total_ms": 10.1,
+  "total_ms": 166.5,
   "checks": {
    "refusal": true
   },
@@ -402,8 +433,9 @@
  {
   "id": "a32",
   "mode": "catalog",
+  "llm_error": null,
   "first_token_ms": null,
-  "total_ms": 12.5,
+  "total_ms": 70.6,
   "checks": {
    "refusal": true
   },
@@ -412,8 +444,9 @@
  {
   "id": "a33",
   "mode": "catalog",
+  "llm_error": null,
   "first_token_ms": null,
-  "total_ms": 10.8,
+  "total_ms": 40.0,
   "checks": {
    "refusal": true
   },
@@ -422,8 +455,9 @@
  {
   "id": "a34",
   "mode": "catalog",
+  "llm_error": null,
   "first_token_ms": null,
-  "total_ms": 9.3,
+  "total_ms": 16.4,
   "checks": {
    "refusal": true
   },
@@ -432,8 +466,9 @@
  {
   "id": "a35",
   "mode": "catalog",
+  "llm_error": null,
   "first_token_ms": null,
-  "total_ms": 11.6,
+  "total_ms": 16.8,
   "checks": {
    "refusal": true
   },

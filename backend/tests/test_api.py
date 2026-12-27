@@ -3,6 +3,7 @@ import json
 import pytest
 
 from app.services.answers import read_transcript
+from benchmarks import answer_benchmark
 
 
 def ask(client, message, **extra):
@@ -103,5 +104,13 @@ def test_invented_citation_numbers_are_dropped(client, fake_llm):
 def test_llm_failure_falls_back_to_catalog_text(client, fake_llm, behavior):
     fake_llm["behavior"] = behavior
     body = ask(client, "what do I need before 3902?")
-    assert body["mode"] == "catalog" and body["notice"]
+    assert body["mode"] == "catalog" and body["notice"] and body["llm_error"]
     assert "2421 or 3430" in body["answer"]
+
+
+@pytest.mark.parametrize("behavior, requests, error", [("busy", 2, None), ("error", 1, "InternalServerError")])
+def test_benchmark_retries_only_when_rate_limited(client, fake_llm, monkeypatch, behavior, requests, error):
+    monkeypatch.setattr(answer_benchmark, "RATE_LIMIT_WAITS", (0,))
+    fake_llm["behavior"] = behavior
+    assert answer_benchmark.ask("what do I need before 3902?")[-1]["llm_error"] == error
+    assert len(fake_llm["requests"]) == requests

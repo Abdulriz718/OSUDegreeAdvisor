@@ -8,12 +8,17 @@ Run from `backend/`. Settings are tuned on `dev_questions.json`; everything else
 | same script | Off-topic questions refused | 39/40 |
 | `eligibility_benchmark.py` | "Can I take X?" verdicts on 40 courses not seen while writing the parser | 113/119 (95.0%), one false "eligible" |
 | `answer_benchmark.py` | Whole answers: source, verdict, facts, citations, refusal. No LLM | 33/35 (94.3%) |
+| same script, `gemini-3.5-flash-lite` | Same checks on the model's own text. 28 of 30 answers; 2 fell back to catalog text | 28/33 (84.8%) |
 
 ## Read this before quoting a number
 
 - The 95% interval for the hit@5 gain over the original code is +17.5 to +40.0 points.
 - Eligibility now scores 119/119 because the misses were fixed after the first run. Quote 113/119.
   The answer benchmark now scores 35/35 for the same reason. Quote 33/35.
+- All 5 Gemini misses are citations the app could not read: four in combined brackets such as `[1, 2]`, one answer cut
+  off early. It stated no course number that was missing from its sources. The two fallbacks were a
+  server error and a timeout, and are left out of the 33.
+- Median time to Gemini's first word was 1.0 s. The slowest was 3.4 s, close to the 3.5 s limit.
 - An AI assistant wrote and labelled the questions. They are not real student questions.
 - BM25 plus vectors scored 75/80, one question better than vectors alone (74/80). On the dev
   questions full-text fusion did not help, so the simpler search stayed.
