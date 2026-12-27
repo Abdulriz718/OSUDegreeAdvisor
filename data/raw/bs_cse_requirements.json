@@ -1,0 +1,263 @@
+{
+ "retrieved": "2026-12-27",
+ "note": "Summarized by hand from the two official pages in each record's url.",
+ "documents": [
+  {
+   "slug": "core",
+   "title": "BS CSE core courses",
+   "content": "All BS CSE students take these eight core courses: CSE 2221 Software I (4 credits), CSE 2231 Software II (4), CSE 2321 Foundations I (3), CSE 2331 Foundations II (3), CSE 2421 Systems I (4), CSE 2431 Systems II (3), CSE 3341 Principles of Programming Languages (3), and CSE 2501 Social, Ethical, and Professional Issues (1) or Philos 2338.",
+   "courses": [
+    "CSE 2221",
+    "CSE 2231",
+    "CSE 2321",
+    "CSE 2331",
+    "CSE 2421",
+    "CSE 2431",
+    "CSE 3341",
+    "CSE 2501"
+   ],
+   "url": "https://cse.osu.edu/prospective-students/undergrad/majors/bs-cse-program-information",
+   "specialization": null
+  },
+  {
+   "slug": "core-choices",
+   "title": "BS CSE core choices (pick one from each pair or group)",
+   "content": "BS CSE students choose five additional core courses, one from each group. Software engineering or databases: CSE 3231 or CSE 3241. Architecture or networking: CSE 3421 or CSE 3461. AI or game and animation: CSE 3521 or CSE 3541. Junior project: CSE 3901 (web applications), CSE 3902 (interactive systems) or CSE 3903 (system software). Senior capstone: CSE 5911, CSE 5912, CSE 5913, CSE 5914 or CSE 5915. Specializations may dictate some of these choices.",
+   "courses": [
+    "CSE 3231",
+    "CSE 3241",
+    "CSE 3421",
+    "CSE 3461",
+    "CSE 3521",
+    "CSE 3541",
+    "CSE 3901",
+    "CSE 3902",
+    "CSE 3903",
+    "CSE 5911",
+    "CSE 5912",
+    "CSE 5913",
+    "CSE 5914",
+    "CSE 5915"
+   ],
+   "url": "https://cse.osu.edu/prospective-students/undergrad/majors/bs-cse-program-information",
+   "specialization": null
+  },
+  {
+   "slug": "capstone",
+   "title": "BS CSE senior capstone options",
+   "content": "Every BS CSE student completes one 4-credit capstone: CSE 5911 Software Applications, CSE 5912 Game Design and Development, CSE 5913 Computer Animation, CSE 5914 Knowledge-Based Systems, or CSE 5915 Information Systems. CSE 5912 and CSE 5913 count as electives in the graphics and game design specialization; CSE 5914 counts as an elective in the AI specialization.",
+   "courses": [
+    "CSE 5911",
+    "CSE 5912",
+    "CSE 5913",
+    "CSE 5914",
+    "CSE 5915"
+   ],
+   "url": "https://cse.osu.edu/prospective-students/undergrad/majors/bs-cse-program-information",
+   "specialization": null
+  },
+  {
+   "slug": "technical-electives",
+   "title": "BS CSE technical electives",
+   "content": "BS CSE students need 17 credit hours of technical electives, at least 9 of them in CSE. The chosen specialization determines some of those 9 hours. The remaining 8 hours can be CSE courses at the 3000 level or higher that do not already count toward a requirement, or approved non-CSE courses at the 2000 level or higher. A non-CSE course qualifies if it is part of a completed minor, is on the pre-approved list, or is approved by petition.",
+   "courses": [],
+   "url": "https://cse.osu.edu/prospective-students/undergrad/majors/bs-cse-program-information",
+   "specialization": null
+  },
+  {
+   "slug": "elective-limits",
+   "title": "Limits on S/U and research courses as technical electives",
+   "content": "No more than 2 of CSE 4251, 4252, 4253 and 4256 (the one-credit S/U programming language courses) may count toward technical electives. No more than 6 hours total of CSE 4193, 4998 and 4999 (individual studies, undergraduate research and thesis research) may count.",
+   "courses": [
+    "CSE 4251",
+    "CSE 4252",
+    "CSE 4253",
+    "CSE 4256",
+    "CSE 4193",
+    "CSE 4998",
+    "CSE 4999"
+   ],
+   "url": "https://cse.osu.edu/prospective-students/undergrad/majors/bs-cse-program-information",
+   "specialization": null
+  },
+  {
+   "slug": "non-cse-core",
+   "title": "BS CSE required courses outside CSE",
+   "content": "BS CSE majors also take ECE 2060 Introduction to Digital Logic (3 credits), ECE 2360 Electronics for CSE Majors (3), Math 2568 Linear Algebra (3), Math 3345 Foundations of Higher Mathematics (3) and Stat 3470 Probability and Statistics for Engineers (3). ECE 2360 is required for students who entered the program in or after Autumn 2022; earlier students may take ECE 2020.",
+   "courses": [
+    "ECE 2060",
+    "ECE 2360",
+    "MATH 2568",
+    "MATH 3345",
+    "STAT 3470"
+   ],
+   "url": "https://cse.osu.edu/prospective-students/undergrad/majors/bs-cse-program-information",
+   "specialization": null
+  },
+  {
+   "slug": "math-science-electives",
+   "title": "BS CSE math and science electives",
+   "content": "BS CSE students take 8 credits of math or science electives from a set list: Math 2153, Math 2255 or 2415, Stat 4201, Stat 5301, Anthrop 2200, Biology 1113, Biology 1114, Chem 1210, Chem 1250, EarthSc 1121, EarthSc 1122, ENR 2100, ENR 3000 with 3001, FdScTe 2200, HCS 2201, HCS 2202 and Physics 1251.",
+   "courses": [],
+   "url": "https://cse.osu.edu/prospective-students/undergrad/majors/bs-cse-program-information",
+   "specialization": null
+  },
+  {
+   "slug": "general-education",
+   "title": "BS CSE general education",
+   "content": "BS CSE students need 24 credits of general education. The breakdown is on the College of Engineering's General Education page.",
+   "courses": [],
+   "url": "https://cse.osu.edu/prospective-students/undergrad/majors/bs-cse-program-information",
+   "specialization": null
+  },
+  {
+   "slug": "sample-schedule",
+   "title": "BS CSE sample four-year schedule",
+   "content": "Year 1: Engr 1100, 1181 and 1182, Math 1151 and 1172, Physics 1250, CSE 1223 in autumn, CSE 2221 in spring (C- or better needed). Year 2: CSE 2231, CSE 2321 and Stat 3470 in autumn; CSE 2331, CSE 2421, ECE 2060 and Math 3345 in spring. Year 3: CSE 2431, a 390X project, ECE 2360 and Math 2568 in autumn; the 32X1, 34X1 and 35X1 choices and CSE 2501 in spring. Year 4: CSE 3341 and technical electives in autumn; a 591X capstone and technical electives in spring.",
+   "courses": [
+    "CSE 1223",
+    "CSE 2221",
+    "CSE 2231",
+    "CSE 2321",
+    "CSE 2331",
+    "CSE 2421",
+    "CSE 2431",
+    "CSE 2501",
+    "CSE 3341"
+   ],
+   "url": "https://cse.osu.edu/prospective-students/undergrad/majors/bs-cse-program-information",
+   "specialization": null
+  },
+  {
+   "slug": "pocat",
+   "title": "Graduation steps for BS CSE",
+   "content": "The graduation application is due by the second Friday of the term before the one you graduate in. During the graduation term, BS CSE students must also complete the POCAT exit test.",
+   "courses": [],
+   "url": "https://cse.osu.edu/prospective-students/undergrad/majors/bs-cse-program-information",
+   "specialization": null
+  },
+  {
+   "slug": "spec-ai",
+   "title": "Artificial Intelligence specialization",
+   "content": "The Artificial Intelligence (AI) specialization requires CSE 3521 plus two of these electives: CSE 5523 Machine Learning and Statistical Pattern Recognition, CSE 5524 Computer Vision, CSE 5525 Speech and Language Processing, CSE 5526 Neural Networks, CSE 5243 Data Mining, or the CSE 5914 Knowledge-Based Systems capstone.",
+   "courses": [
+    "CSE 3521",
+    "CSE 5523",
+    "CSE 5524",
+    "CSE 5525",
+    "CSE 5526",
+    "CSE 5243",
+    "CSE 5914"
+   ],
+   "url": "https://cse.osu.edu/bscse-and-bscis-specializations",
+   "specialization": "Artificial Intelligence"
+  },
+  {
+   "slug": "spec-graphics",
+   "title": "Computer Graphics and Game Design specialization",
+   "content": "The Computer Graphics and Game Design specialization requires CSE 3541 and CSE 3902, plus one of: CSE 5542 Real-Time Rendering, CSE 5543 Geometric Modeling, CSE 5544 Data Visualization, CSE 5545 Advanced Computer Graphics, CSE 5546 Virtual Reality, or the CSE 5912 or CSE 5913 capstone.",
+   "courses": [
+    "CSE 3541",
+    "CSE 3902",
+    "CSE 5542",
+    "CSE 5543",
+    "CSE 5544",
+    "CSE 5545",
+    "CSE 5546",
+    "CSE 5912",
+    "CSE 5913"
+   ],
+   "url": "https://cse.osu.edu/bscse-and-bscis-specializations",
+   "specialization": "Computer Graphics and Game Design"
+  },
+  {
+   "slug": "spec-databases",
+   "title": "Database Systems and Data Analytics specialization",
+   "content": "The Database Systems and Data Analytics specialization requires CSE 3241 and CSE 5242, plus one of CSE 5243 Data Mining or CSE 5523 Machine Learning.",
+   "courses": [
+    "CSE 3241",
+    "CSE 5242",
+    "CSE 5243",
+    "CSE 5523"
+   ],
+   "url": "https://cse.osu.edu/bscse-and-bscis-specializations",
+   "specialization": "Database Systems and Data Analytics"
+  },
+  {
+   "slug": "spec-security",
+   "title": "Information and Computation Assurance specialization",
+   "content": "Information and Computation Assurance is the cybersecurity specialization. It requires CSE 3241, CSE 3461, CSE 3901, CSE 4471 Information Security, CSE 5473 Network Security and CSE 5474 Software Security. CSE 5351 and CSE 5472 are recommended.",
+   "courses": [
+    "CSE 3241",
+    "CSE 3461",
+    "CSE 3901",
+    "CSE 4471",
+    "CSE 5473",
+    "CSE 5474",
+    "CSE 5351",
+    "CSE 5472"
+   ],
+   "url": "https://cse.osu.edu/bscse-and-bscis-specializations",
+   "specialization": "Information and Computation Assurance"
+  },
+  {
+   "slug": "spec-networking",
+   "title": "Computer Networking specialization",
+   "content": "The Computer Networking specialization requires CSE 3461 plus two of: CSE 5432 Mobile Handset Systems, CSE 5462 Network Programming, CSE 5463 Wireless Networking, CSE 5472 Information Security Projects, or CSE 5473 Network Security. CSE 3901 and CSE 5351 are recommended.",
+   "courses": [
+    "CSE 3461",
+    "CSE 5432",
+    "CSE 5462",
+    "CSE 5463",
+    "CSE 5472",
+    "CSE 5473",
+    "CSE 3901",
+    "CSE 5351"
+   ],
+   "url": "https://cse.osu.edu/bscse-and-bscis-specializations",
+   "specialization": "Computer Networking"
+  },
+  {
+   "slug": "spec-systems",
+   "title": "Computer Systems specialization",
+   "content": "The Computer Systems specialization requires CSE 3421, one of CSE 5433 Operating Systems Laboratory or CSE 5441 Parallel Computing, and one more from CSE 5433, CSE 5441, CSE 3461 or CSE 5243. CSE 5434 is recommended. CSE 6421, 6431 and 6441 are recommended but open to undergraduates only by petition.",
+   "courses": [
+    "CSE 3421",
+    "CSE 5433",
+    "CSE 5441",
+    "CSE 3461",
+    "CSE 5243",
+    "CSE 5434",
+    "CSE 6421",
+    "CSE 6431",
+    "CSE 6441"
+   ],
+   "url": "https://cse.osu.edu/bscse-and-bscis-specializations",
+   "specialization": "Computer Systems"
+  },
+  {
+   "slug": "spec-software-engineering",
+   "title": "Software Engineering specialization",
+   "content": "The Software Engineering specialization requires CSE 3231 and CSE 3232, plus one of: CSE 3321 Automata, CSE 5234 Distributed Enterprise Computing, CSE 5235 Applied Enterprise Architectures, CSE 5236 Mobile Application Development, or CSE 5474 Software Security.",
+   "courses": [
+    "CSE 3231",
+    "CSE 3232",
+    "CSE 3321",
+    "CSE 5234",
+    "CSE 5235",
+    "CSE 5236",
+    "CSE 5474"
+   ],
+   "url": "https://cse.osu.edu/bscse-and-bscis-specializations",
+   "specialization": "Software Engineering"
+  },
+  {
+   "slug": "spec-overview",
+   "title": "Choosing a BS CSE or BS CIS specialization",
+   "content": "Every BS CSE and BS CIS major must take a specialization. The options are Artificial Intelligence, Computer Graphics and Game Design, Database Systems and Data Analytics, Information and Computation Assurance, Computer Networking, Computer Systems, Software Engineering, or an individualized plan agreed with an academic advisor. Students usually pick one when applying to the major and can change it through their advisor.",
+   "courses": [],
+   "url": "https://cse.osu.edu/bscse-and-bscis-specializations",
+   "specialization": null
+  }
+ ]
+}

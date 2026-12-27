@@ -2,35 +2,24 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --foreground-rgb: 33, 35, 37;
-  --background-start-rgb: 247, 248, 250;
-  --background-end-rgb: 255, 255, 255;
-}
-
 body {
-  color: rgb(var(--foreground-rgb));
-  background: linear-gradient(
-      to bottom,
-      transparent,
-      rgb(var(--background-end-rgb))
-    )
-    rgb(var(--background-start-rgb));
-  min-height: 100vh;
+  @apply bg-osu-gray-light text-osu-charcoal;
 }
 
-/* Custom scrollbar */
-::-webkit-scrollbar {
-  width: 6px;
-  height: 6px;
+:focus-visible {
+  outline: 3px solid #212325;
+  outline-offset: 2px;
 }
-::-webkit-scrollbar-track {
-  background: #f1f1f1;
+
+.answer > * + * {
+  @apply mt-3;
 }
-::-webkit-scrollbar-thumb {
-  background: #c5c5c5;
-  border-radius: 4px;
+.answer ul {
+  @apply list-disc pl-5;
 }
-::-webkit-scrollbar-thumb:hover {
-  background: #a0a0a0;
+.answer ol {
+  @apply list-decimal pl-5;
+}
+.answer a {
+  @apply font-medium text-osu-scarlet underline;
 }

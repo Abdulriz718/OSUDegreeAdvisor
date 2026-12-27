@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "OSU CSE Degree Advisor | AI-Powered Course Planning",
-  description: "Campus-specific course and degree advisor for Ohio State Computer Science & Engineering students with cited RAG answers.",
+  title: "OSU CSE Degree Advisor",
+  description: "Check prerequisites and degree requirements for Ohio State CSE courses, with sources.",
 };
 
 export default function RootLayout({

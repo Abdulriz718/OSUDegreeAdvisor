@@ -1,24 +1,15 @@
-"use client";
-
-import React, { useState } from "react";
+import { Chat } from "../components/Chat";
+import { EligibilityPanel } from "../components/EligibilityPanel";
 import { Header } from "../components/Header";
-import { CourseFilterBar } from "../components/CourseFilterBar";
-import { ChatBox } from "../components/ChatBox";
-import { CourseFilter } from "../types";
 
 export default function Home() {
-  const [activeFilter, setActiveFilter] = useState<CourseFilter>({});
-
   return (
-    <main className="flex flex-col min-h-screen bg-slate-50">
+    <>
       <Header />
-      <CourseFilterBar
-        activeFilter={activeFilter}
-        onSelectFilter={setActiveFilter}
-      />
-      <div className="flex-1 flex flex-col">
-        <ChatBox activeFilter={activeFilter} />
-      </div>
-    </main>
+      <main className="mx-auto grid max-w-7xl gap-8 px-4 py-6 sm:px-6 lg:grid-cols-[minmax(0,1fr)_360px]">
+        <Chat />
+        <EligibilityPanel />
+      </main>
+    </>
   );
 }

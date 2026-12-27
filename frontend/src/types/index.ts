@@ -1,45 +1,59 @@
-export interface Citation {
+export interface Source {
+  number: number;
+  kind: "course" | "degree";
+  code: string;
   title: string;
-  course_code?: string | null;
-  source_type: "course_catalog" | "degree_checklist" | string;
-  url?: string | null;
+  url: string;
   snippet: string;
 }
 
-export interface ChatMessage {
-  id: string;
-  role: "user" | "assistant" | "system";
-  content: string;
-  citations?: Citation[];
-  timestamp: string;
-  isStreaming?: boolean;
+export interface Eligibility {
+  course: string;
+  title: string;
+  status: "eligible" | "conditional" | "not_eligible";
+  missing: string[];
+  blocked: string[];
+  conditions: string[];
+  prereq_text: string;
 }
 
 export interface CourseFilter {
-  department?: string;
   min_level?: number;
   max_level?: number;
   specialization?: string;
 }
 
-export interface Course {
+export type ChatEvent =
+  | { type: "sources"; sources: Source[]; eligibility: Eligibility | null; retrieval_ms: number }
+  | { type: "token"; content: string }
+  | {
+      type: "done";
+      mode: "llm" | "catalog";
+      notice: string | null;
+      cited: number[];
+      first_token_ms: number | null;
+      total_ms: number;
+    }
+  | { type: "error"; message: string };
+
+export interface Message {
+  id: string;
+  role: "user" | "assistant";
+  content: string;
+  sources: Source[];
+  eligibility: Eligibility | null;
+  retrievalMs?: number;
+  result?: Extract<ChatEvent, { type: "done" }>;
+  error?: string;
+  streaming: boolean;
+}
+
+export interface CourseSummary {
   code: string;
   title: string;
-  credit_hours: number;
-  description: string;
-  prerequisites: string[];
-  typically_offered: string[];
-  specializations: string[];
-  syllabus_url?: string;
 }
 
-export interface ChatRequest {
-  message: string;
-  history?: { role: string; content: string }[];
-  filters?: CourseFilter | null;
-}
-
-export interface ChatResponse {
-  answer: string;
-  citations: Citation[];
+export interface Health {
+  courses: number;
+  answers: string;
 }

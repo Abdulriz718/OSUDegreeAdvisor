@@ -1,0 +1,1388 @@
+[
+ {
+  "code": "CSE 1110",
+  "title": "Introduction to Computing Technology",
+  "credit_hours": 3,
+  "description": "This course of general interest provides fundamental computer literacy, interweaving important computer literacy concepts with introductory and intermediate Microsoft Office productivity software concepts. Computer literacy concepts include: computer hardware and software, computer networking, internet concepts, artificial intelligence, and computer ethics.",
+  "prereq_text": "Prereq: Not open to students with credit for 1111 or 1113.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 1111",
+  "title": "Introduction to Computer-Assisted Problem Solving",
+  "credit_hours": 3,
+  "description": "Problem solving techniques using productivity software; spreadsheets, formulas, conditional logic; relational databases, relational algebra; word processing; data presentation; graphics.",
+  "prereq_text": "Prereq: Not open to students with credit for 1112 (105), 1113 (101), or 200.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 1222",
+  "title": "Introduction to Computer Programming in C++ for Engineers and Scientists",
+  "credit_hours": 3,
+  "description": "Introduction to computer programming and to problem solving techniques using computer programs with applications in engineering and the physical sciences; algorithm development; programming lab experience.",
+  "prereq_text": "Concur: Math 1151, 1154, or 1161. Not open to students with credit for Engr 1281.01 or 1281.02.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 1223",
+  "title": "Introduction to Computer Programming in Java",
+  "credit_hours": 3,
+  "description": "Introduction to computer programming and to problem solving techniques using computer programs; programming lab experience.",
+  "prereq_text": "Prereq: Math 1120, 1130, 1140, 1148, 1149, 1150, or 1151, or Math Placement Level M.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 1224",
+  "title": "Introduction to Computer Programming in Python",
+  "credit_hours": 3,
+  "description": "Introduction to computer programming and to problem solving techniques using computer programs; programming lab experience.",
+  "prereq_text": "Prereq: Math 1120, 1130, 1140, 1148, 1149, 1150, or 1151, or Math Placement Level M.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 2111",
+  "title": "Modeling and Problem Solving with Spreadsheets and Databases",
+  "credit_hours": 3,
+  "description": "Spreadsheet and database modeling/programming concepts and techniques to solve business related problems; efficient/effective data handling, computational analysis and decision support. Additional topics: computer concepts, networking, project integration.",
+  "prereq_text": "Prereq: Math 1130 or above, or Math Placement Level L. Not open to students with credit for 1111 or 1112.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 2112",
+  "title": "Modeling and Problem Solving with Spreadsheets and Databases for Engineers",
+  "credit_hours": 3,
+  "description": "Spreadsheet and database modeling/programming concepts and techniques to solve business and engineering related problems; efficient/effective data handling, computational analysis and decision support.",
+  "prereq_text": "Prereq: 1222, 1223, 1224, Engr 1281.01H, or 1281.02H. Prereq or concur: Math 1151, 1161.01, or 1161.02. Not open to students with credit for 1111, 1112, 1113, or 2111.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 2122",
+  "title": "Data Structures Using C++",
+  "credit_hours": 3,
+  "description": "Introduction to programming in C++ and object-oriented programming; encapsulation using classes, inheritance, etc.",
+  "prereq_text": "Prereq: 1222 (202). Not open to students with credit for 230.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 2123",
+  "title": "Data Structures Using Java",
+  "credit_hours": 3,
+  "description": "Subroutines and modular programming; searching; basic data structures; recursion; introduction to sequential files.",
+  "prereq_text": "Prereq: 1223.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 2124",
+  "title": "Intermediate Python Programming",
+  "credit_hours": 3,
+  "description": "A second course in Python programming covering topics such as object-oriented programming, recursive programming, searching and sorting, and basic data structures such as linked lists.",
+  "prereq_text": "Prereq: 1224.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 2193",
+  "title": "Individual Studies in Computer Science and Engineering",
+  "credit_hours": 10,
+  "description": "Planning, conducting, and reporting a special study appropriate to the needs of the students.",
+  "prereq_text": "Prereq: Permission of instructor. Repeatable to a maximum of 10 cr hrs or 10 completions. This course is graded S/U.",
+  "terms_listed": [
+   "Summer 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 2221",
+  "title": "Software I: Software Components",
+  "credit_hours": 4,
+  "description": "Intellectual foundations of software engineering; design-by-contract principles; mathematical modeling of software functionality; component-based software from client perspective; layered data representation.",
+  "prereq_text": "Prereq: 1212, 1221, 1222, 1223, 1224, Engr 1221, 1281.01H, 1281.02H, or CSE Placement Level A. Prereq or concur: Math 1151, 1161.01, or 1161.02. Not open to students with credit for 5022.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 2231",
+  "title": "Software II: Software Development and Design",
+  "credit_hours": 4,
+  "description": "Data representation using hashing, search trees, and linked data structures; algorithms for sorting; using trees for language processing; component interface design; best practices in Java.",
+  "prereq_text": "Prereq: 2221 with a C- or above. Concur: 2321. Not open to students with credit for 2231.01.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 2321",
+  "title": "Foundations I: Discrete Structures",
+  "credit_hours": 3,
+  "description": "Propositional and first-order logic; basic proof techniques; graphs, trees; analysis of algorithms; asymptotic analysis; recurrence relations.",
+  "prereq_text": "Prereq: 2122, 2123, 2124 or 2221; and Math 1151 or 1161. Concur (for students with credit for 2221): 2231.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 2331",
+  "title": "Foundations II: Data Structures and Algorithms",
+  "credit_hours": 3,
+  "description": "Design/analysis of algorithms and data structures; divide-and-conquer; sorting and selection, search trees, hashing, graph algorithms, string matching; probabilistic analysis; randomized algorithms; NP-completeness.",
+  "prereq_text": "Prereq: 2122, 2123, 2124 or 2231; and 2321; and Stat 3460, 3470 or 3201; and enrollment in CSE, CIS, ECE, Data Analytics, Math majors or CS minor. Not open to students with credit for 5331.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 2371",
+  "title": "Quantum Circuits and Algorithms",
+  "credit_hours": 3,
+  "description": "Designed to provide students with a broad introduction to quantum computing, the future of computing. Using tools such as QBraid, students from diverse backgrounds will visualize quantum computing concepts and compare them with classical computing models. This will enable the comparison of quantum algorithms and their advantages over corresponding classical algorithms.",
+  "prereq_text": "Prereq: Soph, Jr, or Sr standing.",
+  "terms_listed": [
+   "Autumn 2026"
+  ]
+ },
+ {
+  "code": "CSE 2421",
+  "title": "Systems I: Introduction to Low-Level Programming and Computer Organization",
+  "credit_hours": 4,
+  "description": "Introduction to computer architecture at machine and assembly language level; pointers and addressing; C programming at machine level; computer organization.",
+  "prereq_text": "Prereq: 2122, 2123, or 2231; and 2321 or Math 2566; and enrollment in CSE, CIS, Data Analytics, Music (BS), Eng Physics, or Math major.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 2431",
+  "title": "Systems II: Introduction to Operating Systems",
+  "credit_hours": 3,
+  "description": "Introduction to operating system concepts: process, CPU scheduling, memory management, file system and storage, and multi-threaded programming.",
+  "prereq_text": "Prereq: 2421, or 2451 and ECE 2560; and enrollment in CSE, CIS, Data Analytics, Engr Physics, or ECE major. Not open to students with credit for 5431.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 2451",
+  "title": "Advanced C Programming",
+  "credit_hours": 2,
+  "description": "Advanced C features for students with significant programming experience in another language.",
+  "prereq_text": "Prereq: 2221 or 222. Concur: 2231 or 321. Not open to students with credit for 2421.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 2501",
+  "title": "Social, Ethical, and Professional Issues in Computing",
+  "credit_hours": 1,
+  "description": "Social, ethical, and professional issues facing computing professionals; ethical principles; discussion of case studies.",
+  "prereq_text": "Prereq: 2122, 2123, or 2231; and GE writing and comm course: level 2, or GE foundation writing and info literacy course; and enrollment in CSE or CIS or DA major, or Information Security minor; or Grad standing. Not open to students with credit for 5501.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 2521",
+  "title": "Building AI with AI",
+  "credit_hours": 3,
+  "description": "A hands-on, systems-level introduction to artificial intelligence for students with introductory Python knowledge. Students explore AI as software components within application pipelines: building, evaluating, and debugging real-world AI workflows with modern APIs and open-source libraries while examining historical, ethical, and societal impacts of AI.",
+  "prereq_text": "Prereq: 1224, 2221 or CompEdu 2300; and Math 1120, 1130, 1140, 1148, 1149, 1150, 1151, or Math Placement Level M.",
+  "terms_listed": [
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 3231",
+  "title": "Software Engineering Techniques",
+  "credit_hours": 3,
+  "description": "Software engineering issues, techniques, methodologies and technologies; software lifecycle activities: requirements analysis, architecture, design, testing, deployment, maintenance; project management; enterprise software systems; frameworks.",
+  "prereq_text": "Prereq: 3901 or 3902 or 3903. Not open to students with credit for 5231 (757).",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 3232",
+  "title": "Software Requirements Analysis",
+  "credit_hours": 3,
+  "description": "Information systems analysis; object-oriented analysis models and tools; use cases, system modeling using UML; requirements specification development; term project.",
+  "prereq_text": "Prereq: 3241, 3901, 3902, 3903, or 5241; and enrollment in CIS, CSE, ECE, or Business Info Sys major. Not open to students with credit for 5232.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 3241",
+  "title": "Introduction to Database Systems",
+  "credit_hours": 3,
+  "description": "Database systems use, logical design, entity-relationship model, normalization, query languages and SQL, relational algebra and calculus, object relational databases, XML, active databases; database design project.",
+  "prereq_text": "Prereq: 2122, 2123, 2124 or 2231; and 2321, or 2111 and Math 2366; and enrollment in CSE, CIS, ISE, Data Analytics, ECE, Engr Physics, Business Info Sys majors, or CS minor. Not open to students with credit for 5241.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 3244",
+  "title": "Data Management in the Cloud",
+  "credit_hours": 3,
+  "description": "Systematic organization of data on cloud computing architectures; basic indexing techniques, including B-tree and hash-based indexing; fundamentals of query optimization, including access path selection and cardinality estimation; full and partial replication; data partitioning and distributed task scheduling.",
+  "prereq_text": "Prereq: 3241 or 5241; and 2421 or 3430; and enrollment in CSE, CIS, or Data Analytics major.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 3321",
+  "title": "Automata and Formal Languages",
+  "credit_hours": 3,
+  "description": "Machine-based and grammatical models of computation; finite automata and regular languages, pushdown automata and context-free languages, Turing machines; non-determinism; Church's Thesis.",
+  "prereq_text": "Prereq: 2231, 2421, 2331, and Math 3345; and enrollment in CSE, CIS, ECE, or Math major. Not open to students with credit for 5321.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 3341",
+  "title": "Principles of Programming Languages",
+  "credit_hours": 3,
+  "description": "Formal languages and grammars; recursive descent parsing; data types, expressions, control structures, parameter passing; compilers and interpreters; memory management; functional programming principles.",
+  "prereq_text": "Prereq: 2231, 2331 (680), and 2421, and 3901 (560), 3902, or 3903. Not open to students with credit for 5341 (655).",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 3421",
+  "title": "Introduction to Computer Architecture",
+  "credit_hours": 3,
+  "description": "Organization of hardware and software in modern computer systems, including instruction set design, processor control, ALU design, pipelining, multicores and accelerators, and memory subsystem design.",
+  "prereq_text": "Prereq: 2231, and 2421 or ECE 2560, and 2060; and enrollment in CSE, CIS, or ECE majors. Not open to students with credit for 5421.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 3430",
+  "title": "Overview of Computer Systems For Non-Majors",
+  "credit_hours": 4,
+  "description": "Introduction to computer architecture and organization at machine and assembly level; pointers and addressing using C programming; introduction to operating system concepts: process, memory management, file system and storage, and multi-threaded programming.",
+  "prereq_text": "Prereq: 2122, 2123, 2124 or 2231; and 2321; and enrollment in Data Analytics major or CS minor. Not open to students with credit for 2421 or 2431. Not open to CSE/CIS majors.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 3461",
+  "title": "Computer Networking and Internet Technologies",
+  "credit_hours": 3,
+  "description": "Computer networks, communication protocols, Internet TCP/IP and applications, wireless communications and network security.",
+  "prereq_text": "Prereq: 2421; or 3430; or 2451 and ECE 2560; and enrollment in CIS, CSE, ECE, Engr Physics, or Data Analytics major. Prereq or concur: 2431 or 3430. Not open to students with credit for 5461.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 3521",
+  "title": "Survey of Artificial Intelligence I: Basic Techniques",
+  "credit_hours": 3,
+  "description": "Survey of basic concepts and techniques in artificial intelligence, including problem solving, knowledge representation, and machine learning.",
+  "prereq_text": "Prereq: 2331 or 5331; and Math 2174 or 2568 or 4568 or 5520H; and Stat 3201 or 3450 or 3460 or 3470 or 4201 or Math 4530 or 5530H; and enrollment in CSE, CIS, ECE or Data Analytics major. Not open to students with credit for 5521.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 3541",
+  "title": "Computer Game and Animation Techniques",
+  "credit_hours": 3,
+  "description": "Fundamental algorithms and mathematics in production of computer animation and video games, emphasizing control and rendering of animated characters.",
+  "prereq_text": "Prereq: 3901, 3902, or 3903; and enrollment in CSE, CIS, Music (BS), or ECE major. Not open to students with credit for 5541.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 3901",
+  "title": "Project: Design, Development, and Documentation of Web Applications",
+  "credit_hours": 4,
+  "description": "Intensive group project involving design, development, and documentation of a web application; client-side and server-side scripting; communication skills emphasized; builds programming maturity.",
+  "prereq_text": "Prereq: 2231; and 2321; and 2421 or 3430, or 2451 and ECE 2560; and enrollment in CSE, CIS, ECE, or Data Analytics major.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 3902",
+  "title": "Project: Design, Development, and Documentation of Interactive Systems",
+  "credit_hours": 4,
+  "description": "Intensive group project involving design, development, and documentation of an interactive software system, a 2D interactive game; communication skills emphasized; builds programming maturity.",
+  "prereq_text": "Prereq: 2231; and 2321; and 2421 or 3430, or 2451 and ECE 2560; and enrollment in CSE, CIS, ECE, Music (BS), or Data Analytics major.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 3903",
+  "title": "Project: Design, Development, and Documentation of System Software",
+  "credit_hours": 4,
+  "description": "Intensive group project involving design, development, and documentation of system software including an assembler and a linking loader; communication skills emphasized; builds programming maturity.",
+  "prereq_text": "Prereq: 2231; and 2321; and 2421 or 3430, or 2451 and ECE 2560; and enrollment in CSE, CIS, ECE, or Data Analytics major.",
+  "terms_listed": [
+   "Autumn 2026"
+  ]
+ },
+ {
+  "code": "CSE 4191",
+  "title": "Professional Practice in Industry",
+  "credit_hours": 0,
+  "description": "Preparation and submission of a comprehensive report based on actual employment experience in a co-op job in industry.",
+  "prereq_text": "Prereq: Permission of the CSE Advising Office. Repeatable to a maximum of 8 completions. This course is progress graded (S/U).",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 4193",
+  "title": "Individual Studies in Computer Science and Engineering",
+  "credit_hours": 10,
+  "description": "Designed to give the student an opportunity to pursue special studies not otherwise offered.",
+  "prereq_text": "Prereq: Permission of instructor. Repeatable to a maximum of 10 cr hrs or 10 completions. This course is graded S/U.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 4251",
+  "title": "The UNIX Programming Environment",
+  "credit_hours": 1,
+  "description": "Introduction to the UNIX programming environment including: shell programming (csh); regular expressions; makefiles; grep, sed, and awk programming languages.",
+  "prereq_text": "Prereq: 2122, 2123, 2124 or 2231; and 2321; and enrollment in CSE, CIS, ECE, Engr Physics, Data Analytics major, or CS minor. This course is graded S/U.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 4252",
+  "title": "Programming in C++",
+  "credit_hours": 1,
+  "description": "Syntax and pragmatics of C++ programming; C++ types, arrays, classes, pointers; objects and classes; compile-time vs. run-time picture; inheritance; template classes.",
+  "prereq_text": "Prereq: 2123, 2124, or 2231; and 2321; and enrollment in CSE, CIS, ECE, Engr Physics, or Data Analytics major, or CS minor. Not open to students with credit for 2122. This course is graded S/U.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 4253",
+  "title": "Programming in C#",
+  "credit_hours": 1,
+  "description": "C# programming for students well-versed in programming with another object-oriented language.",
+  "prereq_text": "Prereq: 2122, 2123, 2124 or 2231; and 2321; and enrollment in CSE, CIS, ECE, Engr Physics, or Data Analytics major, or CS minor. This course is graded S/U.",
+  "terms_listed": [
+   "Autumn 2026"
+  ]
+ },
+ {
+  "code": "CSE 4256",
+  "title": "Programming in Python",
+  "credit_hours": 1,
+  "description": "Python programming for students well-versed in programming with another imperative language.",
+  "prereq_text": "Prereq: 2122, 2123, or 2231; and 2321; and enrollment in CSE, CIS, ECE, Engr Physics, or Data Analytics major, or CS minor. Not open to students with credit for 2124. This course is graded S/U.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 4471",
+  "title": "Information Security",
+  "credit_hours": 3,
+  "description": "Introduction to security of digital information; threats and attacks; regulations; risk management; attack detection and response; cryptography; forensics; technical training and certifications.",
+  "prereq_text": "Prereq: 2122, 2123, 2124, or 2231; and 2321; and enrollment in CSE, CIS, ECE, or Data Analytics major, or Information Security or CS minor.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 4998",
+  "title": "Undergraduate Research in Computer Science and Engineering",
+  "credit_hours": 10,
+  "description": "Opportunity for undergraduate student to conduct research in Computer Science and Engineering.",
+  "prereq_text": "Prereq: Permission of instructor. Repeatable to a maximum of 10 cr hrs or 10 completions. This course is graded S/U.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 4998H",
+  "title": "Undergraduate Research in Computer Science and Engineering",
+  "credit_hours": 10,
+  "description": "Opportunity for undergraduate student to conduct research in Computer Science and Engineering.",
+  "prereq_text": "Prereq: Honors standing, and permission of instructor. Repeatable to a maximum of 10 cr hrs or 10 completions. This course is graded S/U.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 4999",
+  "title": "Computer Science and Engineering Research for Thesis",
+  "credit_hours": 10,
+  "description": "Supervised research and project work arranged individually.",
+  "prereq_text": "Prereq: Permission of instructor. Repeatable to a maximum of 10 cr hrs or 10 completions. This course is graded S/U.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 4999H",
+  "title": "Computer Science and Engineering Research for Thesis",
+  "credit_hours": 10,
+  "description": "Supervised research and project work arranged individually for honors students.",
+  "prereq_text": "Prereq: Honors standing, and permission of instructor. Repeatable to a maximum of 10 cr hrs or 10 completions. This course is graded S/U.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5022",
+  "title": "Software I: Software Components",
+  "credit_hours": 3,
+  "description": "Intellectual foundations of software engineering; design-by-contract principles; mathematical modeling of software functionality; component-based software from client perspective; layered data representation. Previous programming experience in any language required.",
+  "prereq_text": "Prereq: At least one term of Calculus. Not open to students with credit for 2221, 2231, 4221, 321, or 502. Not open to students enrolled in a CSE or CIS major.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5023",
+  "title": "Software II: Software Development and Design",
+  "credit_hours": 3,
+  "description": "Data representation using hashing, search trees, and linked data structures; algorithms for sorting; using trees for language processing; component interface design; best practices in Java.",
+  "prereq_text": "Prereq: 2221 or 5022. Not open to students with credit for 2231 or 2231.01.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5032",
+  "title": "Foundations I: Discrete Structures",
+  "credit_hours": 2,
+  "description": "Propositional and first-order logic; basic proof techniques; graphs, trees; analysis of algorithms; asymptotic analysis; recurrence relations.",
+  "prereq_text": "Prereq: 5022 or equiv. Not open to students with credit for 2321, 625, or 680.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026"
+  ]
+ },
+ {
+  "code": "CSE 5042",
+  "title": "Systems I: Introduction to Low-Level Programming and Computer Organization",
+  "credit_hours": 3,
+  "description": "Introduction to computer architecture at machine and assembly language level; pointers and addressing; C programming at machine level; computer organization.",
+  "prereq_text": "Prereq: 2122, 2123, or 2231; and 2321 or Math 2566; or Grad standing. Not open to students with credit for 2421.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5052",
+  "title": "Survey of Artificial Intelligence for Non-Majors",
+  "credit_hours": 3,
+  "description": "Survey of the basic concepts and techniques in artificial intelligence, including problem solving, knowledge representation, and machine learning.",
+  "prereq_text": "Prereq: 1211, 1221, 1222, 1223, 1224 or 2221; or Grad standing. Not open to students with credit for 3521, or 5521, or to students enrolled in a CSE or CIS major.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5194.01",
+  "title": "Group Studies in Computer Science and Engineering",
+  "credit_hours": 10,
+  "description": "Designed to give the student an opportunity to pursue special studies not otherwise offered.",
+  "prereq_text": "Prereq: Permission of instructor. Repeatable to a maximum of 10 cr hrs or 10 completions.",
+  "terms_listed": [
+   "Autumn 2026"
+  ]
+ },
+ {
+  "code": "CSE 5231",
+  "title": "Software Engineering Techniques",
+  "credit_hours": 2,
+  "description": "Software engineering issues, techniques, methodologies and technologies; software lifecycle activities: requirements analysis, architecture, design, testing, deployment, maintenance; project management; enterprise software systems; frameworks.",
+  "prereq_text": "Prereq: 3901 or 3902 or 3903 (560). Not open to students with credit for 3231 (757).",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5232",
+  "title": "Software Requirements Analysis",
+  "credit_hours": 2,
+  "description": "Information systems analysis; object-oriented analysis models and tools; use cases, system modeling using UML; requirements specification development; term project.",
+  "prereq_text": "Prereq: 3241 or 3901 or 3902 or 3903 (560) or 5241 (670). Not open to students with credit for 3232 (616).",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5234",
+  "title": "Distributed Enterprise Computing",
+  "credit_hours": 3,
+  "description": "Current application and middleware frameworks for distributed enterprise computing; XML; Enterprise Java; SOAP and REST web services; AJAX and JSON; enterprise service bus; Hadoop; mobile computing.",
+  "prereq_text": "Prereq: 2431 or 5431 (660). Not open to students with credit for 769.",
+  "terms_listed": [
+   "Autumn 2026"
+  ]
+ },
+ {
+  "code": "CSE 5236",
+  "title": "Mobile Application Development",
+  "credit_hours": 3,
+  "description": "Mobile application development frameworks; Architecture, design and engineering issues, techniques, methodologies for mobile application development.",
+  "prereq_text": "Prereq: 3901 or 3902 or 3903 (560).",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5239",
+  "title": "Intermediate Studies in Software Engineering",
+  "credit_hours": 3,
+  "description": "Intermediate-level topics in software engineering.\nRepeatable to a maximum of 12 cr hrs or 6 completions.",
+  "prereq_text": "",
+  "terms_listed": [
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5241",
+  "title": "Introduction to Database Systems",
+  "credit_hours": 2,
+  "description": "Database systems use; logical design; entity-relationship model; normalization; query languages and SQL; relational algebra and calculus; object relational databases; XML; active databases; database design project.",
+  "prereq_text": "Prereq: 2122, 2123, 2124 or 2231; and 2321, or 2111 and Math 2366. Not open to students with credit for 3241.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5242",
+  "title": "Advanced Database Management Systems",
+  "credit_hours": 3,
+  "description": "Transaction management; query processing and optimization; organization of database systems, advanced indexing, multi-dimensional data, similarity-based analysis, performance evaluation, new database applications.",
+  "prereq_text": "Prereq: 3241 or 5241, and 2421 or 5042.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5243",
+  "title": "Introduction to Data Mining",
+  "credit_hours": 3,
+  "description": "Knowledge discovery, data mining, data preprocessing, data transformations; clustering, classification, frequent pattern mining, anomaly detection, graph and network analysis; applications. It is assumed that students either have basic Python skills or possess general programming experience and can acquire Python competency through independent study.",
+  "prereq_text": "Prereq: 3241 or 5241; and 2331, 5331, Stat 3301, or ISE 3200; and enrollment in CSE, CIS, ECE, Data Analytics, or ISE major.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5249",
+  "title": "Intermediate Studies in Databases",
+  "credit_hours": 3,
+  "description": "Intermediate-level topics in databases.\nRepeatable to a maximum of 12 cr hrs or 6 completions.",
+  "prereq_text": "",
+  "terms_listed": [
+   "Autumn 2026"
+  ]
+ },
+ {
+  "code": "CSE 5251",
+  "title": "Introduction to Software Startups",
+  "credit_hours": 3,
+  "description": "Learn how to build and launch a software venture from scratch. Topics include startup ecosystems, agile development, technical product design, MVP creation, funding, team-building, and AI integration. Students work in teams to develop prototypes, analyze market fit, and pitch ideas to real-world stakeholders.",
+  "prereq_text": "Prereq: 3901, 3902 or 3903; and 3241, 3521 or 3231; or grad standing; or permission of instructor.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5321",
+  "title": "Automata and Formal Languages",
+  "credit_hours": 2,
+  "description": "Machine-based and grammatical models of computation; finite automata and regular languages, pushdown automata and context-free languages, Turing machines; non-determinism; Church's Thesis; halting problem.",
+  "prereq_text": "Prereq: 2231 or 321, and 2421 or 360, and 2331 or Math 566. Not open to students with credit for 3321 (625).",
+  "terms_listed": [
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5331",
+  "title": "Foundations II: Data Structures and Algorithms",
+  "credit_hours": 2,
+  "description": "Design/analysis of algorithms and data structures; divide-and-conquer; sorting and selection, search trees, hashing, graph algorithms, string matching; probabilistic analysis; randomized algorithms; NP-completeness.",
+  "prereq_text": "Prereq: 2122, 2123, 2124 or 2231; and 2321; and Stat 3460, 3470 or 3201. Not open to students with credit for 2331.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5339",
+  "title": "Intermediate Studies in Algorithms",
+  "credit_hours": 3,
+  "description": "Intermediate-level topics in algorithms.\nRepeatable to a maximum of 12 cr hrs or 6 completions.",
+  "prereq_text": "",
+  "terms_listed": [
+   "Autumn 2026"
+  ]
+ },
+ {
+  "code": "CSE 5341",
+  "title": "Principles of Programming Languages",
+  "credit_hours": 2,
+  "description": "Formal languages and grammars; recursive descent parsing; data types, expressions, control structures, parameter passing; compilers and interpreters; memory management; functional programming principles.",
+  "prereq_text": "Prereq: 2231, 2331 (680) and 2421, and 3901 (560), 3902, or 3903. Not open to students with credit for 3341 (655).",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5343",
+  "title": "Compiler Design and Implementation",
+  "credit_hours": 3,
+  "description": "Lexical and syntax analysis using compiler generation tools; type checking; intermediate code; control-flow analysis; dataflow analysis; code optimizations; code generation; compiler project.",
+  "prereq_text": "Prereq: 3901 (560), 3902, or 3903, and 3341 (655). Not open to students with credit for 756.",
+  "terms_listed": [
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5351",
+  "title": "Introduction to Cryptography",
+  "credit_hours": 3,
+  "description": "Foundations of cryptography; mathematical formulations/proofs of security goals; theory and practical constructions of encryption schemes, MACs, digital signatures; zero-knowledge proof systems; cryptographic protocols.",
+  "prereq_text": "Prereq: 2331 (680), 5331, Math 4573 (573), or 4580 (580), and Stat 3460 (427) or 3470. Not open to students with credit for 723 or 794Q.",
+  "terms_listed": [
+   "Autumn 2026"
+  ]
+ },
+ {
+  "code": "CSE 5361",
+  "title": "Numerical Methods",
+  "credit_hours": 3,
+  "description": "Numerical methods for scientific computation: computer arithmetic, rounding errors, machine precision, machine representation, root-finding, interpolation, integration, linear systems, splines, smoothing, curve-fitting, linear programming.",
+  "prereq_text": "Prereq: 2231, and Math 2568 (268) or 571, and 1151 (151). Not open to students with credit for 541.",
+  "terms_listed": [
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5421",
+  "title": "Introduction to Computer Architecture",
+  "credit_hours": 2,
+  "description": "Organization of hardware and software in modern computer systems, including instruction set design, processor control, ALU design, pipelining, multicores and accelerators, and memory subsystem design.",
+  "prereq_text": "Prereq: 2231, and 2421 or ECE 2560, and enrollment in CSE, CIS, or ECE majors; or Grad standing. Not open to students with credit for 3421.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5431",
+  "title": "Systems II: Introduction to Operating Systems",
+  "credit_hours": 2,
+  "description": "Introduction to operating system concepts: process, CPU scheduling, memory management, file system and storage, and multi-threaded programming.",
+  "prereq_text": "Prereq: 5042 or equiv. Not open to students with credit for 2431.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5432",
+  "title": "Mobile Handset Systems and Networking",
+  "credit_hours": 3,
+  "description": "Mobile handset architecture: processors, memory, I/O devices, sensors, virtual machine and power management; different ranges of wireless communication technologies; TCP/IP over wireless; mobile social networking.",
+  "prereq_text": "Prereq: 2421, 3430, or 2451 and ECE 2560; or Grad standing.",
+  "terms_listed": [
+   "Autumn 2026"
+  ]
+ },
+ {
+  "code": "CSE 5433",
+  "title": "Operating Systems Laboratory",
+  "credit_hours": 3,
+  "description": "Introduction to the internals of operating systems; designing and implementing components within commercial operating systems: system calls, CPU scheduling, context switching, process management, memory management, file systems.",
+  "prereq_text": "Prereq: 2431 or 5431. Not open to students with credit for 662.",
+  "terms_listed": [
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5434",
+  "title": "Comparative Operating Systems",
+  "credit_hours": 3,
+  "description": "A careful examination of a number of representative computer operating systems.",
+  "prereq_text": "Prereq: 2431 (660) or 5431. Not open to students with credit for 741.",
+  "terms_listed": [
+   "Summer 2026"
+  ]
+ },
+ {
+  "code": "CSE 5441",
+  "title": "Introduction to Parallel Computing",
+  "credit_hours": 3,
+  "description": "Parallel programming models; sequential and parallel performance issues; high-performance computer architecture; design, analysis, implementation and performance evaluation of parallel algorithms.",
+  "prereq_text": "Prereq: 2231, 2321, and 2421; or 2231, 2321, and 3430; or 2231, 2321, 2451, and ECE 2560; or Grad standing.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5449",
+  "title": "Intermediate Studies in Parallel Computing",
+  "credit_hours": 3,
+  "description": "Intermediate-level topics in parallel computing.\nRepeatable to a maximum of 12 cr hrs or 6 completions.",
+  "prereq_text": "",
+  "terms_listed": [
+   "Autumn 2026"
+  ]
+ },
+ {
+  "code": "CSE 5461",
+  "title": "Computer Networking and Internet Technologies",
+  "credit_hours": 2,
+  "description": "Computer networks, communication protocols, Internet TCP/IP and applications, wireless communications and network security.",
+  "prereq_text": "Prereq: 2451, and 2421 or ECE 2560 (265). Concur: 2431. Not open to students with credit for 3461 (677).",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5462",
+  "title": "Network Programming",
+  "credit_hours": 3,
+  "description": "IP-based socket programming in C/C++, TinyOS programming in NesC.",
+  "prereq_text": "Prereq: 3461, 5461, or ECE 3561.",
+  "terms_listed": [
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5463",
+  "title": "Introduction to Wireless Networking",
+  "credit_hours": 3,
+  "description": "Fundamental concepts in cellular design, Wireless-LANs, MANETs, and sensor networks will be explored. Specific topics will include propagation, fading, cellular-design, power-management, routing, scheduling, and control.",
+  "prereq_text": "Prereq: 3461, or ECE 3561, and Stat 2450, or 3470; or Grad standing in Engineering or Math and Physical Sciences. Cross-listed in ECE 5101.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5469",
+  "title": "Intermediate Studies in Computer Networking",
+  "credit_hours": 3,
+  "description": "Intermediate-level topics in computer networking.\nRepeatable to a maximum of 12 cr hrs or 6 completions.",
+  "prereq_text": "",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5471",
+  "title": "Introduction to Cybersecurity",
+  "credit_hours": 3,
+  "description": "Introduction to cybersecurity. Technical fundamentals of data, software, component, network, and system security. Cybersecurity from an organizational and societal view point, including human factors.",
+  "prereq_text": "Prereq: Jr, Sr, or Grad standing, or permission of instructor. Not open to students with credit for ECE 5561. Cross-listed in ECE 5561.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5472",
+  "title": "Information Security Projects",
+  "credit_hours": 3,
+  "description": "Team-based projects: solve information security problems (mobile/static host/network hardening, intrusion detection and vulnerability scanning, forensics); results communicated through report writing and presentation.",
+  "prereq_text": "Prereq: 3901, 3902, or 3903, and 3461, 5461, or 4471; or Grad standing.",
+  "terms_listed": [
+   "Autumn 2026"
+  ]
+ },
+ {
+  "code": "CSE 5473",
+  "title": "Network Security",
+  "credit_hours": 3,
+  "description": "Security threats and services, elements of cryptography, protocols for security services, network and internet security, advanced security issues and technologies.",
+  "prereq_text": "Prereq: 3461 or 5461.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5474",
+  "title": "Software Security",
+  "credit_hours": 3,
+  "description": "Software security fundamentals, secure coding principles and practices, common software vulnerabilities, memory exploits (shell code), vulnerability analysis (e.g., reverse engineering, fuzzing and symbolic execution), and defenses against common vulnerability exploitation.",
+  "prereq_text": "Prereq: 2431, or Grad standing.",
+  "terms_listed": [
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5477.01",
+  "title": "Offensive Security",
+  "credit_hours": 3,
+  "description": "This course will give students an overview of existing offensive computing techniques, which include well known attacks that break confidentiality, integrity and availability of computing resources. Attacks targeting on human weaknesses without taking special care to security will also be discussed.",
+  "prereq_text": "Prereq: 2431, 5431, or Grad standing. Not open to students with credit for ECE 5567.01. Cross-listed in ECE 5567.01.",
+  "terms_listed": [
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5477.02",
+  "title": "Reverse Engineering and Malware Analysis",
+  "credit_hours": 3,
+  "description": "This course will give students an overview of cutting edge reverse engineering techniques as well as software security and defense practices. Programming experience in C required.",
+  "prereq_text": "Prereq: 2431, 5431, or Grad standing. Prereq or concur: 5471 or ECE 5561. Not open to students with credit for ECE 5567.02. Cross-listed in ECE 5567.02.",
+  "terms_listed": [
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5479",
+  "title": "Intermediate Studies in Computer Security",
+  "credit_hours": 3,
+  "description": "Intermediate-level topics in computer security.\nRepeatable to a maximum of 12 cr hrs or 6 completions.",
+  "prereq_text": "",
+  "terms_listed": [
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5501",
+  "title": "Social, Ethical, and Professional Issues in Computing",
+  "credit_hours": 1,
+  "description": "Social, ethical, and professional issues facing computing professionals; ethical principles; discussion of case studies.",
+  "prereq_text": "Prereq: 2122, 2123, or 2231; and GE writing and comm course: level 2, or GE foundation writing and info literacy course; and enrollment in CSE or CIS major, or Information Security minor; or Grad standing. Not open to students with credit for 2501.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5523",
+  "title": "Machine Learning and Statistical Pattern Recognition",
+  "credit_hours": 3,
+  "description": "Introduction to basic concepts of machine learning and statistical pattern recognition; techniques for classification, clustering and data representation and their theoretical analysis.",
+  "prereq_text": "Prereq: 3521, 5521, or 5243; and 5522, Stat 3460, or 3470; and Math 2568, 2174, 4568, or 5520H; or Grad standing.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5524",
+  "title": "Computer Vision for Human-Computer Interaction",
+  "credit_hours": 3,
+  "description": "Computer vision algorithms for use in human-computer interactive systems; image formation, image features, segmentation, shape analysis, object tracking, motion calculation, and applications.",
+  "prereq_text": "Prereq: 2331, or Sr or Grad standing. Not open to students with credit for 634.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5525",
+  "title": "Natural Language Processing",
+  "credit_hours": 3,
+  "description": "Introduction to natural language processing (NLP), to enable computers to use human languages as input, output, or both. The course will introduce core problems and methodologies in NLP, including machine learning, problem design, and evaluation methods.",
+  "prereq_text": "Prereq: 3521 or 5521; and Stat 3201, 3460 or 3470; or grad standing.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5526",
+  "title": "Introduction to Neural Networks",
+  "credit_hours": 3,
+  "description": "Survey of fundamental methods and techniques of neural networks; single- and multi-layer perceptrons; radial-basis function networks; support vector machines; recurrent networks; supervised and unsupervised learning.",
+  "prereq_text": "Prereq: 3521 or 5521. Not open to students with credit for 779.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5539",
+  "title": "Intermediate Studies in Artificial Intelligence",
+  "credit_hours": 3,
+  "description": "Intermediate-level topics in artificial intelligence.\nRepeatable to a maximum of 12 cr hrs or 6 completions.",
+  "prereq_text": "",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5541",
+  "title": "Computer Game and Animation Techniques",
+  "credit_hours": 2,
+  "description": "Fundamental algorithms and mathematics in the production of computer animation and video games, emphasizing the control and rendering of animated characters.",
+  "prereq_text": "Prereq: 3901 or 3902 or 3903 (560). Not open to students with credit for 3541 (683).",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5542",
+  "title": "Real-Time Rendering",
+  "credit_hours": 3,
+  "description": "Comprehensive list of topics in real-time rendering using OpenGL and GLSL, including coordinate systems, transformations, viewing, illumination, texture mapping, and shader-based algorithms.",
+  "prereq_text": "Prereq: 3901 (560) or 3902 or 3903, and Math 2568 (568) or 571. Not open to students with credit for 781.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5544",
+  "title": "Introduction to Data Visualization",
+  "credit_hours": 3,
+  "description": "Principles and methods for visualizing data from measurements and calculations in physical and life sciences, and transactional and social disciplines; information visualization; scientific visualization.",
+  "prereq_text": "Prereq: 5361, Stat 3301, 3541, or 5541. Not open to students with credit for 694L.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5559",
+  "title": "Intermediate Studies in Computer Graphics",
+  "credit_hours": 3,
+  "description": "Intermediate-level topics in computer graphics.\nRepeatable to a maximum of 12 cr hrs or 6 completions.",
+  "prereq_text": "",
+  "terms_listed": [
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5889",
+  "title": "Intermediate Studies in Multidisciplinary Computing",
+  "credit_hours": 3,
+  "description": "Intermediate-level topics in multidisciplinary computing techniques\nRepeatable to a maximum of 8 cr hrs or 4 completions.",
+  "prereq_text": "",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5911",
+  "title": "Capstone Design: Software Applications",
+  "credit_hours": 4,
+  "description": "Capstone design project: application of software engineering techniques, methodologies and technologies in software lifecycle activities using enterprise software frameworks; teamwork, written and oral communication.",
+  "prereq_text": "Prereq: 3231 or 5231; and 2501, or Philos 1338 or 2338; and CSE 3901, 3902 or 3903; and GenEd 1201 or 2601; and GE writing and comm course: level 2, or GE foundation writing and info literacy course; or Grad standing.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5912",
+  "title": "Capstone Design: Game Design and Development",
+  "credit_hours": 4,
+  "description": "Capstone design project; conceptual and technical design and implementation of interactive game, integrating custom code and toolkits; teamwork, written and oral communication skills.",
+  "prereq_text": "Prereq: 3541 or 5541; and 2501, or Philos 1338 or 2338; and CSE 3901, or 3902 or 3903; and GenEd 1201 or 2601; and GE writing and comm course: level 2, or GE foundation writing and info literacy course; or Grad standing.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5914",
+  "title": "Capstone Design: Knowledge-Based Systems",
+  "credit_hours": 4,
+  "description": "Capstone design project; conceptual and technical design; theory and practice of knowledge-based systems; teamwork, written and oral communication skills.",
+  "prereq_text": "Prereq: 3521 or 5521; and 2501, or Philos 1338 or 2338; and CSE 3901, or 3902 or 3903; and GenEd 1201 or 2601; and GE writing and comm course: level 2, or GE foundation writing and info literacy course; or Grad standing.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5915",
+  "title": "Capstone Design: Information Systems",
+  "credit_hours": 4,
+  "description": "Capstone design project; information system principles: database design methods and tools, indexing, searching, application development, testing, evaluation; teamwork, written and oral communication skills.",
+  "prereq_text": "Prereq: 3241 or 5241; and 2501, or Philos 1338 or 2338; and CSE 3901, or 3902 or 3903; and GenEd 1201 or GenEd 2601; and GE writing and comm course: level 2, or GE foundation writing and info literacy course; or Grad standing.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 5917.01H",
+  "title": "Capstone Design: Integrated Business and Engineering Software Innovation (IBE-SI)",
+  "credit_hours": 3,
+  "description": "Capstone design project required for IBE-SI students. Students work on real-world, open-ended problems with oversight and mentorship from an industry partner / sponsor. Teams follow a value creation / product development cycle applying the practices of market research, user-centered design, and minimal viable product (MVP).",
+  "prereq_text": "Prereq: 2331, BusMHR 2400H and 3400H; and enrollment in the Integrated Business and Engineering (IBE) program.",
+  "terms_listed": [
+   "Autumn 2026"
+  ]
+ },
+ {
+  "code": "CSE 5917.02H",
+  "title": "Capstone Design: Integrated Business and Engineering Software Innovation (IBE-SI) Capstone 2",
+  "credit_hours": 3,
+  "description": "Capstone design project required for IBE-SI students. Students work on real-world, open-ended problems with oversight and mentorship from an industry partner / sponsor. Teams follow a value creation / product development cycle applying the practices of market research, user-centered design, and minimal viable product (MVP).",
+  "prereq_text": "Prereq: 5917.01H; GE theme citizenship for div and just wrld course, 2501 or Philos 2338; and enrollment in the Integrated Business and Engineering (IBE) program.",
+  "terms_listed": [
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 6011",
+  "title": "Computational Thinking in Context",
+  "credit_hours": 3,
+  "description": "Introduction to computational thinking, focusing on problem solving and programming concepts such as abstraction; Use of computing to discover new insights from data; How computers and the internet work; Societal impacts of computing innovations.",
+  "prereq_text": "Prereq: Permission of instructor.",
+  "terms_listed": [
+   "Summer 2026"
+  ]
+ },
+ {
+  "code": "CSE 6193",
+  "title": "Individual Studies in Computer Science and Engineering",
+  "credit_hours": 10,
+  "description": "Designed to give the student an opportunity to pursue special studies not otherwise offered.",
+  "prereq_text": "Prereq: Permission of instructor. Repeatable to a maximum of 10 cr hrs or 10 completions. This course is graded S/U.",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 6249",
+  "title": "Advanced Studies in Databases",
+  "credit_hours": 3,
+  "description": "Advanced-level topics in databases.\r\nRepeatable to a maximum of 24 cr hrs or 8 completions. This course is graded S/U.",
+  "prereq_text": "",
+  "terms_listed": [
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 6321",
+  "title": "Computability and Complexity",
+  "credit_hours": 3,
+  "description": "Turing machines, decidability, recursive enumerability; many-to-one and polynomial-time reductions; NP-completeness, Cook-Levin Theorem; Recursion Theorem.",
+  "prereq_text": "Prereq: 3321 (625) or 5321. Not open to students with credit for 725.",
+  "terms_listed": [
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 6331",
+  "title": "Algorithms",
+  "credit_hours": 3,
+  "description": "Algorithm design paradigms; mathematical analysis of algorithms.",
+  "prereq_text": "Prereq: 2331 (680) or 5331. Not open to students with credit for 780.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 6341",
+  "title": "Foundations of Programming Languages",
+  "credit_hours": 3,
+  "description": "Conceptual foundations of programming languages: attribute grammars; types; functional languages; language semantics; abstract interpretation.",
+  "prereq_text": "Prereq: 3341 (655) or 5341. Not open to students with credit for 755.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 6421",
+  "title": "Computer Architecture",
+  "credit_hours": 3,
+  "description": "Principles and tradeoffs behind the design of modern computer architectures, including instruction-level parallelism, memory system design, advanced cache architectures, cache coherence, multiprocessors, energy-efficient and embedded architectures.",
+  "prereq_text": "Prereq: 3431 (660) or 5431, and 3421 (675), 5421, or ECE 5362 (662). Not open to students with credit for 775.",
+  "terms_listed": [
+   "Autumn 2026"
+  ]
+ },
+ {
+  "code": "CSE 6422",
+  "title": "Advanced Computer Architecture",
+  "credit_hours": 3,
+  "description": "Fundamental design issues in parallel architectures, design of scalable shared memory and distributed memory systems, interconnection networks (on-chip and off-chip), multi-core architectures, accelerators, embedded systems, and exascale systems.",
+  "prereq_text": "Prereq: 6421 (775) and 6441 (721). Not open to students with credit for 875.",
+  "terms_listed": [
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 6429",
+  "title": "Advanced Studies in Computer Architecture",
+  "credit_hours": 3,
+  "description": "Advanced-level topics in computer architecture.\r\nRepeatable to a maximum of 24 cr hrs or 8 completions. This course is graded S/U.",
+  "prereq_text": "",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 6431",
+  "title": "Advanced Operating Systems",
+  "credit_hours": 3,
+  "description": "Advanced topics in operating systems and concurrency; introduction to distributed systems.",
+  "prereq_text": "Prereq: 2431 (660) or 5431. Not open to students with credit for 760.",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 6461",
+  "title": "Computer Communication Networks",
+  "credit_hours": 3,
+  "description": "Foundational understanding of network analysis, error-control, routing, congestion-control, multi-access,and their examples in the context of the existing communication networks. A previous course in statistics is recommended for students taking this course.",
+  "prereq_text": "Prereq: Grad standing in Engr. Not open to students with credit for ECE 6101. Cross-listed in ECE 6101.",
+  "terms_listed": [
+   "Autumn 2026"
+  ]
+ },
+ {
+  "code": "CSE 6469",
+  "title": "Advanced Studies in Computer Networking",
+  "credit_hours": 3,
+  "description": "Advanced-level topics in computer networking.\r\nRepeatable to a maximum of 24 cr hrs or 8 completions. This course is graded S/U.",
+  "prereq_text": "",
+  "terms_listed": [
+   "Summer 2026"
+  ]
+ },
+ {
+  "code": "CSE 6520",
+  "title": "Foundations of Applied Artificial Intelligence for Non-Majors",
+  "credit_hours": 3,
+  "description": "Introduction to computer programming, to problem solving techniques using computer programs, and to the mathematical foundations of Artificial Intelligence. Specifically geared towards graduate students from non-Computer Science backgrounds with examples drawn from Artificial Intelligence.",
+  "prereq_text": "Prereq: Not open to students enrolled in CSE major.",
+  "terms_listed": [
+   "Autumn 2026"
+  ]
+ },
+ {
+  "code": "CSE 6521",
+  "title": "Artificial Intelligence",
+  "credit_hours": 3,
+  "description": "Survey of advanced concepts, techniques, and applications of artificial intelligence, including knowledge representation, learning, natural language understanding, and vision.",
+  "prereq_text": "Prereq: 4256 or equiv., Math 4568 or equiv., and Stat 3470 or equiv. Not open to students with credit for 5521 or 5522.",
+  "terms_listed": [
+   "Autumn 2026"
+  ]
+ },
+ {
+  "code": "CSE 6539",
+  "title": "Advanced Studies in Artificial Intelligence",
+  "credit_hours": 3,
+  "description": "Advanced-level topics in artificial intelligence.\r\nRepeatable to a maximum of 24 cr hrs or 8 completions. This course is graded S/U.",
+  "prereq_text": "",
+  "terms_listed": [
+   "Autumn 2026"
+  ]
+ },
+ {
+  "code": "CSE 6559",
+  "title": "Advanced Studies in Computer Graphics",
+  "credit_hours": 3,
+  "description": "Advanced-level topics in computer graphics.\r\nRepeatable to a maximum of 24 cr hrs or 8 completions. This course is graded S/U.",
+  "prereq_text": "",
+  "terms_listed": [
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 6891",
+  "title": "Departmental Research Seminar",
+  "credit_hours": 1,
+  "description": "This course consists of lectures and classroom activities on frontier research by faculty members in the Department. The objectives include introducing the students to the research areas being conducted by the graduate faculty in the Department; and encouraging students to become actively involved in one of the research areas.",
+  "prereq_text": "Prereq: Grad standing in CSE, or permission of instructor. This course is graded S/U.",
+  "terms_listed": [
+   "Autumn 2026"
+  ]
+ },
+ {
+  "code": "CSE 6998",
+  "title": "MS Research in Computer Science and Engineering",
+  "credit_hours": 10,
+  "description": "MS research in Computer Science and Engineering.\r\nRepeatable to a maximum of 10 completions. This course is graded S/U.",
+  "prereq_text": "",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 6999",
+  "title": "MS Thesis Research in Computer Science and Engineering",
+  "credit_hours": 10,
+  "description": "MS research in Computer Science and Engineering, leading to a thesis.\r\nRepeatable to a maximum of 10 completions. This course is graded S/U.",
+  "prereq_text": "",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 8998",
+  "title": "PhD Research in Computer Science and Engineering",
+  "credit_hours": 10,
+  "description": "PhD research in Computer Science and Engineering.\r\nRepeatable to a maximum of 10 completions. This course is graded S/U.",
+  "prereq_text": "",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ },
+ {
+  "code": "CSE 8999",
+  "title": "PhD Dissertation Research in Computer Science and Engineering",
+  "credit_hours": 10,
+  "description": "PhD research in Computer Science and Engineering, leading to a dissertation.\r\nRepeatable to a maximum of 10 completions. This course is graded S/U.",
+  "prereq_text": "",
+  "terms_listed": [
+   "Summer 2026",
+   "Autumn 2026",
+   "Spring 2027"
+  ]
+ }
+]

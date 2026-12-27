@@ -1,5 +1,4 @@
-version: "3.8"
-
+# Optional. The backend starts its own Postgres when DATABASE_URL is empty.
 services:
   db:
     image: pgvector/pgvector:pg16

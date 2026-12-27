@@ -1,48 +1,33 @@
-from typing import List, Union
-from pydantic import AnyHttpUrl, field_validator
+from pathlib import Path
+
 from pydantic_settings import BaseSettings, SettingsConfigDict
+
+ROOT = Path(__file__).resolve().parents[3]
 
 
 class Settings(BaseSettings):
-    model_config = SettingsConfigDict(
-        env_file=".env",
-        env_file_encoding="utf-8",
-        case_sensitive=True,
-        extra="ignore"
-    )
+    model_config = SettingsConfigDict(env_file=ROOT / ".env", extra="ignore")
 
-    PROJECT_NAME: str = "OSU Degree Advisor API"
-    VERSION: str = "0.1.0"
-    API_V1_STR: str = "/api/v1"
-    ENVIRONMENT: str = "development"
-    DEBUG: bool = True
+    # Empty means: start the bundled Postgres in .pgdata/
+    DATABASE_URL: str = ""
 
-    # Database
-    DATABASE_URL: str = "postgresql+psycopg://advisor_user:advisor_password@localhost:5432/osu_degree_advisor"
-
-    # LLM & Embedding Settings
-    LLM_PROVIDER: str = "openai"
-    LLM_MODEL: str = "gpt-4o"
+    # Any OpenAI-compatible chat API. Without a key and model, answers are catalog text only.
     LLM_API_KEY: str = ""
+    LLM_BASE_URL: str = "https://api.openai.com/v1"
+    LLM_MODEL: str = ""
+    LLM_TIMEOUT_SECONDS: float = 3.5
 
-    EMBEDDING_PROVIDER: str = "openai"
-    EMBEDDING_MODEL: str = "text-embedding-3-small"
-    EMBEDDING_DIMENSION: int = 1536
+    EMBED_MODEL: str = "BAAI/bge-small-en-v1.5"
+    EMBED_DIMENSION: int = 384
+    # Below this cosine similarity nothing in the catalog is considered relevant.
+    # Chosen on benchmarks/dev_questions.json, never on the test questions.
+    MIN_SIMILARITY: float = 0.64
 
-    # CORS
-    BACKEND_CORS_ORIGINS: List[str] = [
-        "http://localhost:3000",
-        "http://127.0.0.1:3000",
-    ]
+    CORS_ORIGINS: list[str] = ["http://localhost:3000", "http://127.0.0.1:3000"]
 
-    @field_validator("BACKEND_CORS_ORIGINS", mode="before")
-    @classmethod
-    def assemble_cors_origins(cls, v: Union[str, List[str]]) -> List[str]:
-        if isinstance(v, str) and not v.startswith("["):
-            return [i.strip() for i in v.split(",")]
-        elif isinstance(v, list):
-            return v
-        return []
+    @property
+    def llm_enabled(self) -> bool:
+        return bool(self.LLM_API_KEY and self.LLM_MODEL)
 
 
 settings = Settings()
