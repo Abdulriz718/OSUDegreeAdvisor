@@ -17,7 +17,8 @@ of the LLM's score. Every check is mechanical:
   refusal    off-topic questions get no sources
 
 First run (catalog text, no LLM): 33/35. Two gaps were then fixed, so later
-catalog-text scores are regression checks. First LLM run, gemini-3.5-flash-lite: 28/33.
+catalog-text scores are regression checks. First LLM run, gemini-3.5-flash-lite: 28/33,
+before the app could read citations like "[1, 2]".
 """
 import argparse
 import json

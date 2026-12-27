@@ -18,6 +18,8 @@ Run from `backend/`. Settings are tuned on `dev_questions.json`; everything else
 - All 5 Gemini misses are citations the app could not read: four in combined brackets such as `[1, 2]`, one answer cut
   off early. It stated no course number that was missing from its sources. The two fallbacks were a
   server error and a timeout, and are left out of the 33.
+  The app now splits combined brackets. A rerun scored 30/30 with 5 fallbacks. Quote 28/33: the
+  rerun only shows the fix works.
 - Median time to Gemini's first word was 1.0 s. The slowest was 3.4 s, close to the 3.5 s limit.
 - An AI assistant wrote and labelled the questions. They are not real student questions.
 - BM25 plus vectors scored 75/80, one question better than vectors alone (74/80). On the dev

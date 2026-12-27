@@ -2,7 +2,7 @@ import json
 
 import pytest
 
-from app.services.answers import read_transcript
+from app.services.answers import read_transcript, split_citations
 from benchmarks import answer_benchmark
 
 
@@ -98,6 +98,23 @@ def test_llm_is_not_called_for_off_topic_questions(client, fake_llm):
 def test_invented_citation_numbers_are_dropped(client, fake_llm):
     fake_llm["tokens"] = ["See [1] and [99]."]
     assert ask(client, "what do I need before 3902?")["cited"] == [1]
+
+
+@pytest.mark.parametrize("tokens, expected", [
+    (["Take it [1, 2]."], "Take it [1][2]."),
+    (["Take it [", "1", ", 2", "]", " now"], "Take it [1][2] now"),
+    (["No [1, Eligibility check]."], "No [1]."),
+    (["Both [1; 2] and [3]"], "Both [1][2] and [3]"),
+    (["See [the page](https://osu.edu) [note"], "See [the page](https://osu.edu) [note"),
+])
+def test_split_citations(tokens, expected):
+    assert "".join(split_citations(tokens)) == expected
+
+
+def test_combined_citations_are_listed_as_sources(client, fake_llm):
+    fake_llm["tokens"] = ["Take 2231 first [1", ", 2]."]
+    body = ask(client, "I finished 2221, can I take 2331?")
+    assert body["cited"] == [1, 2] and "[1][2]" in body["answer"]
 
 
 @pytest.mark.parametrize("behavior", ["error", "slow", "dies"])

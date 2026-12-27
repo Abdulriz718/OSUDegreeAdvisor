@@ -6,7 +6,7 @@ verdict and explains it. Without an LLM, the same facts are shown as plain text.
 import logging
 import re
 import time
-from collections.abc import Iterator
+from collections.abc import Iterable, Iterator
 from dataclasses import asdict, dataclass, field
 
 import openai
@@ -26,7 +26,8 @@ NOT_FOUND = (
 
 SYSTEM_PROMPT = """You are an advisor for Ohio State Computer Science & Engineering students.
 Answer only from the numbered sources in the user's message.
-- Put the source number after each fact, like [1]. Only use numbers that appear in the sources.
+- Put the source number after each fact, like [1]. For two sources write [1][2]. Only use numbers
+  that appear in the sources, and put nothing else in brackets.
 - If an "Eligibility check" is given, state that verdict first and never contradict it.
 - If the sources do not answer the question, say so and suggest asking an academic advisor.
 - "Listed in" shows recent terms a course was scheduled. It does not promise future terms.
@@ -196,6 +197,25 @@ def _stream_llm(messages: list[dict]) -> Iterator[str]:
             yield chunk.choices[0].delta.content
 
 
+# Models also write "[1, 2]" or "[1, Eligibility check]", whatever the prompt says.
+_LABEL = r"(?:\d+|eligibility check)"
+_COMBINED = re.compile(rf"\[({_LABEL}(?:\s*[,;]\s*{_LABEL})*)\]", re.IGNORECASE)
+
+
+def split_citations(tokens: Iterable[str]) -> Iterator[str]:
+    """Rewrite "[1, 2]" as "[1][2]", even when a bracket arrives over several tokens."""
+    held = ""
+    for token in tokens:
+        held += token
+        start = held.rfind("[")
+        unfinished = start >= 0 and "]" not in held[start:] and len(held) - start < 40
+        ready, held = (held[:start], held[start:]) if unfinished else (held, "")
+        if ready:
+            yield _COMBINED.sub(lambda m: "".join(f"[{n}]" for n in re.findall(r"\d+", m[1])), ready)
+    if held:
+        yield held
+
+
 def stream_answer(request: ChatRequest) -> Iterator[dict]:
     """Yield events: sources, then token*, then done."""
     start = time.perf_counter()
@@ -212,7 +232,7 @@ def stream_answer(request: ChatRequest) -> Iterator[dict]:
     text, mode, notice, llm_error, first_token_ms = "", "catalog", None, None, None
     if facts.sources and settings.llm_enabled:
         try:
-            for token in _stream_llm(_messages(request, facts)):
+            for token in split_citations(_stream_llm(_messages(request, facts))):
                 if first_token_ms is None:
                     first_token_ms = round((time.perf_counter() - start) * 1000, 1)
                     mode = "llm"
